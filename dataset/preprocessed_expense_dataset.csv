@@ -1,0 +1,701 @@
+id,timestamp,item,amount,currency,amount_usd,payment_method,category,item_clean
+1,2026-07-01 10:24:44,coffee,2.5,USD,2.5,Cash,Food & Beverages,coffee
+2,2026-07-01 14:54:22,motorbike oil change,5.5,USD,5.5,Bank transfer,Transportation,motorbike oil change
+3,2026-07-01 16:59:37,pet supplies and accessories,10.0,USD,10.0,Cash,Shopping,pet supplies and accessories
+4,2026-07-01 17:25:44,Bought an iced latte,2.75,USD,2.75,Bank transfer,Food & Beverages,bought an iced latte
+5,2026-07-02 07:12:03,yogurt drink,10000.0,KHR,2.5,Bank transfer,Food & Beverages,yogurt drink
+6,2026-07-02 12:16:34,steamed rice and soup,1.0,USD,1.0,Bank transfer,Food & Beverages,steamed rice and soup
+7,2026-07-02 14:21:50,iced milk coffee,1.0,USD,1.0,Bank transfer,Food & Beverages,iced milk coffee
+8,2026-07-02 21:36:06,casual t-shirt and pants,53.0,USD,53.0,Bank transfer,Shopping,casual t shirt and pants
+9,2026-07-03 10:56:36,Buy fruit,2.99,USD,2.99,Cash,Food & Beverages,buy fruit
+10,2026-07-03 12:13:39,Fish at aquarium shop,5.25,USD,5.25,Bank transfer,Shopping,fish at aquarium shop
+11,2026-07-03 12:21:09,Fitness club renewal,36.0,USD,36.0,Cash,Health & Personal Care,fitness club renewal
+12,2026-07-03 19:06:48,Mango and banana,1.0,USD,1.0,Cash,Food & Beverages,mango and banana
+13,2026-07-03 20:05:28,netflex subscription,4.0,USD,4.0,Credit / Debit card,Entertainment,netflex subscription
+14,2026-07-03 21:40:59,wifi internet monthly bill,31.0,USD,31.0,Bank transfer,Bills & Utilities,wifi internet monthly bill
+15,2026-07-04 07:03:42,i bought some clothes for holiday,17.0,USD,17.0,Bank transfer,Shopping,i bought some clothes for holiday
+16,2026-07-04 20:17:26,daily food,4.0,USD,4.0,Cash,Food & Beverages,daily food
+17,2026-07-05 11:29:53,oat milk carton,12000.0,KHR,3.0,Cash,Food & Beverages,oat milk carton
+18,2026-07-05 17:09:51,steam game purchase,5.9,USD,5.9,E-wallet,Entertainment,steam game purchase
+19,2026-07-06 07:35:39,Daily food,6.75,USD,6.75,Cash,Food & Beverages,daily food
+20,2026-07-06 11:04:53,casual t-shirt and pants,18.0,USD,18.0,Bank transfer,Shopping,casual t shirt and pants
+21,2026-07-06 14:58:02,Spend on buying water,0.25,USD,0.25,Cash,Food & Beverages,spend on buying water
+22,2026-07-06 15:43:42,daily food,2.5,USD,2.5,Cash,Food & Beverages,daily food
+23,2026-07-07 18:09:33,Bought groceries foods at lucky supermarket,10.88,USD,10.88,Bank transfer,Food & Beverages,bought groceries foods at lucky supermarket
+24,2026-07-07 20:12:39,gas for motorbike,5.9,USD,5.9,Cash,Transportation,gas for motorbike
+25,2026-07-08 07:34:51,phone bill top up,4000.0,KHR,1.0,Bank transfer,Bills & Utilities,phone bill top up
+26,2026-07-08 08:40:45,Yogurt drink,2.9,USD,2.9,Bank transfer,Food & Beverages,yogurt drink
+27,2026-07-08 09:13:16,steamed rice and soup,10000.0,KHR,2.5,Cash,Food & Beverages,steamed rice and soup
+28,2026-07-08 17:48:39,Matcha latte,2.99,USD,2.99,Bank transfer,Food & Beverages,matcha latte
+29,2026-07-08 19:22:46,Fish at aquarium shop,6.99,USD,6.99,Bank transfer,Shopping,fish at aquarium shop
+30,2026-07-08 19:39:25,monthly gym membership,42.1,USD,42.1,Bank transfer,Health & Personal Care,monthly gym membership
+31,2026-07-08 20:31:37,iced matcha latte,12000.0,KHR,3.0,Bank transfer,Food & Beverages,iced matcha latte
+32,2026-07-09 10:37:49,ordered clothes from taobao,15.0,USD,15.0,Credit / Debit card,Shopping,ordered clothes from taobao
+33,2026-07-09 12:12:24,Taobao clothe shopping,39.14,USD,39.14,Bank transfer,Shopping,taobao clothe shopping
+34,2026-07-09 12:55:54,Home monthly payment,173.68,USD,173.68,Bank transfer,Bills & Utilities,home monthly payment
+35,2026-07-09 19:05:28,bought ice cream,2.0,USD,2.0,Cash,Food & Beverages,bought ice cream
+36,2026-07-10 19:28:14,spend on buying water,3000.0,KHR,0.75,Cash,Food & Beverages,spend on buying water
+37,2026-07-10 21:05:56,Smart internet package,3.25,USD,3.25,Cash,Bills & Utilities,smart internet package
+38,2026-07-11 20:38:54,motorbike brake pad repair,2.0,USD,2.0,Cash,Transportation,motorbike brake pad repair
+39,2026-07-12 07:42:39,eating papaya salad at aeon 1,10000.0,KHR,2.5,Cash,Food & Beverages,eating papaya salad at aeon 1
+40,2026-07-12 08:32:47,fixing motor,11.0,USD,11.0,Cash,Transportation,fixing motor
+41,2026-07-12 09:42:00,matcha green tea,8000.0,KHR,2.0,Bank transfer,Food & Beverages,matcha green tea
+42,2026-07-12 11:53:51,fish food and aquarium filter,22.7,USD,22.7,Bank transfer,Shopping,fish food and aquarium filter
+43,2026-07-12 12:29:26,Grab tuk tuk ride,1.9,USD,1.9,Bank transfer,Transportation,grab tuk tuk ride
+44,2026-07-12 13:30:13,phone screen repair,40.0,USD,40.0,Bank transfer,Bills & Utilities,phone screen repair
+45,2026-07-12 14:54:12,Mlbb diamond top up,8.5,USD,8.5,Credit / Debit card,Entertainment,mlbb diamond top up
+46,2026-07-12 16:07:23,wifi internet monthly bill,30.0,USD,30.0,Bank transfer,Bills & Utilities,wifi internet monthly bill
+47,2026-07-12 16:19:52,daily gym pass,12000.0,KHR,3.0,Bank transfer,Health & Personal Care,daily gym pass
+48,2026-07-12 20:55:09,bought ice cream,1.5,USD,1.5,Cash,Food & Beverages,bought ice cream
+49,2026-07-12 21:45:01,phone screen repair,46.7,USD,46.7,Bank transfer,Bills & Utilities,phone screen repair
+50,2026-07-13 11:32:23,fresh fruit at market,2.0,USD,2.0,Cash,Food & Beverages,fresh fruit at market
+51,2026-07-13 14:01:19,Clothe and some useful tool from taobao,14.0,USD,14.0,Bank transfer,Shopping,clothe and some useful tool from taobao
+52,2026-07-13 14:24:03,eating papaya salad at aeon 1,4.9,USD,4.9,Cash,Food & Beverages,eating papaya salad at aeon 1
+53,2026-07-14 11:17:41,Food,3.5,USD,3.5,Bank transfer,Food & Beverages,food
+54,2026-07-14 11:32:56,passapp ride to school,3.0,USD,3.0,Bank transfer,Transportation,passapp ride to school
+55,2026-07-14 16:11:37,Fish at aquarium shop,14.0,USD,14.0,E-wallet,Shopping,fish at aquarium shop
+56,2026-07-14 20:01:54,Pet supplies and accessories,17.0,USD,17.0,Credit / Debit card,Shopping,pet supplies and accessories
+57,2026-07-15 07:39:17,haircut at salon,15000.0,KHR,3.75,Cash,Health & Personal Care,haircut at salon
+58,2026-07-15 09:11:40,fitness club renewal,50.14,USD,50.14,Cash,Health & Personal Care,fitness club renewal
+59,2026-07-15 13:37:33,mineral water,0.25,USD,0.25,Cash,Food & Beverages,mineral water
+60,2026-07-15 22:57:20,change motor oil,20000.0,KHR,5.0,Bank transfer,Transportation,change motor oil
+61,2026-07-16 08:04:53,wifi internet monthly bill,18.0,USD,18.0,Bank transfer,Bills & Utilities,wifi internet monthly bill
+62,2026-07-16 18:47:34,engine oil service,6.99,USD,6.99,Bank transfer,Transportation,engine oil service
+63,2026-07-16 19:41:43,ride hailing trip,2.5,USD,2.5,Bank transfer,Transportation,ride hailing trip
+64,2026-07-17 08:05:45,Fish at aquarium shop,40000.0,KHR,10.0,Cash,Shopping,fish at aquarium shop
+65,2026-07-17 09:18:25,fixing iPad,117.0,USD,117.0,Bank transfer,Bills & Utilities,fixing ipad
+66,2026-07-17 10:05:18,eating papaya salad at aeon 1,1.0,USD,1.0,Cash,Food & Beverages,eating papaya salad at aeon 1
+67,2026-07-17 14:08:40,spent money for gym,4.0,USD,4.0,Cash,Health & Personal Care,spent money for gym
+68,2026-07-18 07:58:40,drinking water bottle,0.25,USD,0.25,Cash,Food & Beverages,drinking water bottle
+69,2026-07-18 19:08:48,steamed rice and soup,1.9,USD,1.9,Bank transfer,Food & Beverages,steamed rice and soup
+70,2026-07-19 07:35:11,fixing motor,5.0,USD,5.0,Cash,Transportation,fixing motor
+71,2026-07-19 08:10:39,Bought Maquette to build model at shop,18.0,USD,18.0,Cash,Education,bought maquette to build model at shop
+72,2026-07-19 09:09:39,Coffee from 66 cafe,2.25,USD,2.25,Credit / Debit card,Food & Beverages,coffee from 66 cafe
+73,2026-07-19 10:58:12,change motor oil,7.75,USD,7.75,Bank transfer,Transportation,change motor oil
+74,2026-07-19 19:41:20,petrol refill at Tela,20000.0,KHR,5.0,Bank transfer,Transportation,petrol refill at tela
+75,2026-07-19 21:54:37,steam game purchase,4.25,USD,4.25,Credit / Debit card,Entertainment,steam game purchase
+76,2026-07-19 22:05:45,gym day pass and water,4.0,USD,4.0,Bank transfer,Health & Personal Care,gym day pass and water
+77,2026-07-20 08:09:24,i bought beef meat from market,20000.0,KHR,5.0,Bank transfer,Food & Beverages,i bought beef meat from market
+78,2026-07-20 14:17:46,Movie tickets,8.0,USD,8.0,Bank transfer,Entertainment,movie tickets
+79,2026-07-20 19:38:52,buy fruit,2.0,USD,2.0,Cash,Food & Beverages,buy fruit
+80,2026-07-21 11:17:27,iced milk coffee,8000.0,KHR,2.0,Bank transfer,Food & Beverages,iced milk coffee
+81,2026-07-21 14:50:53,kitchen storage box,8.5,USD,8.5,Credit / Debit card,Shopping,kitchen storage box
+82,2026-07-21 14:57:30,Fish at aquarium shop,7.0,USD,7.0,Cash,Shopping,fish at aquarium shop
+83,2026-07-21 18:10:54,Passapp ride to school,12000.0,KHR,3.0,E-wallet,Transportation,passapp ride to school
+84,2026-07-22 08:11:51,Grab tuk tuk ride,1.9,USD,1.9,Bank transfer,Transportation,grab tuk tuk ride
+85,2026-07-22 12:34:44,household items at supermarket,7.75,USD,7.75,Bank transfer,Shopping,household items at supermarket
+86,2026-07-22 18:54:02,iced latte,12000.0,KHR,3.0,Cash,Food & Beverages,iced latte
+87,2026-07-23 09:44:10,Grab tuk tuk ride,3.5,USD,3.5,Bank transfer,Transportation,grab tuk tuk ride
+88,2026-07-23 10:37:54,chicken rice for lunch,7000.0,KHR,1.75,Cash,Food & Beverages,chicken rice for lunch
+89,2026-07-23 13:25:12,iced americano,6000.0,KHR,1.5,Cash,Food & Beverages,iced americano
+90,2026-07-24 10:22:17,engine oil service,5.9,USD,5.9,Cash,Transportation,engine oil service
+91,2026-07-24 13:26:29,buy paper and writing board,4.75,USD,4.75,Bank transfer,Education,buy paper and writing board
+92,2026-07-24 17:37:21,hot latte,2.5,USD,2.5,Cash,Food & Beverages,hot latte
+93,2026-07-24 19:35:15,eating papaya salad at aeon 1,10000.0,KHR,2.5,Bank transfer,Food & Beverages,eating papaya salad at aeon 1
+94,2026-07-25 08:12:42,Monthly room rent,179.0,USD,179.0,Bank transfer,Bills & Utilities,monthly room rent
+95,2026-07-25 10:04:55,stationery supplies,3.25,USD,3.25,Cash,Education,stationery supplies
+96,2026-07-25 10:09:02,taobao parcel order,19.7,USD,19.7,Credit / Debit card,Shopping,taobao parcel order
+97,2026-07-25 11:10:58,oat milk carton,1.0,USD,1.0,Bank transfer,Food & Beverages,oat milk carton
+98,2026-07-25 11:47:42,buy vegetable for cooking,20000.0,KHR,5.0,Cash,Food & Beverages,buy vegetable for cooking
+99,2026-07-25 18:50:13,buy tube coffee regular,2.0,USD,2.0,Cash,Food & Beverages,buy tube coffee regular
+100,2026-07-26 16:04:14,university parking ticket,0.25,USD,0.25,Cash,Education,university parking ticket
+101,2026-07-26 19:20:10,monthly room rent,125.0,USD,125.0,Bank transfer,Bills & Utilities,monthly room rent
+102,2026-07-27 22:05:39,express delivery fee,4.0,USD,4.0,Cash,Shopping,express delivery fee
+103,2026-07-28 09:19:05,engine oil service,7.5,USD,7.5,Bank transfer,Transportation,engine oil service
+104,2026-07-28 11:58:04,gas for motorbike,3.0,USD,3.0,Bank transfer,Transportation,gas for motorbike
+105,2026-07-28 19:36:40,passion fruit juice,0.25,USD,0.25,Bank transfer,Food & Beverages,passion fruit juice
+106,2026-07-29 09:25:39,Matcha latte,12000.0,KHR,3.0,Bank transfer,Food & Beverages,matcha latte
+107,2026-07-29 12:24:30,coffee from 66 cafe,4.5,USD,4.5,Cash,Food & Beverages,coffee from 66 cafe
+108,2026-07-29 15:42:21,printing lecture slides,2000.0,KHR,0.5,Bank transfer,Education,printing lecture slides
+109,2026-07-29 20:27:04,toothpaste and toothbrush,3.0,USD,3.0,Bank transfer,Health & Personal Care,toothpaste and toothbrush
+110,2026-07-30 15:32:55,phone screen repair,99.0,USD,99.0,Bank transfer,Bills & Utilities,phone screen repair
+111,2026-07-30 15:39:17,phone case and screen protector,20000.0,KHR,5.0,Bank transfer,Shopping,phone case and screen protector
+112,2026-07-30 17:37:17,Buy water at school cafeteria,0.25,USD,0.25,Bank transfer,Food & Beverages,buy water at school cafeteria
+113,2026-07-31 08:54:57,Daily food,10000.0,KHR,2.5,Bank transfer,Food & Beverages,daily food
+114,2026-07-31 10:36:16,grab tuk tuk ride,2.9,USD,2.9,Bank transfer,Transportation,grab tuk tuk ride
+115,2026-07-31 13:39:32,buy fruit,10000.0,KHR,2.5,Bank transfer,Food & Beverages,buy fruit
+116,2026-07-31 18:24:11,weekend movie ticket and popcorn,24000.0,KHR,6.0,Bank transfer,Entertainment,weekend movie ticket and popcorn
+117,2026-08-01 08:27:30,rice,1.5,USD,1.5,Credit / Debit card,Food & Beverages,rice
+118,2026-08-01 09:02:27,project materials at shop,18.03,USD,18.03,Bank transfer,Education,project materials at shop
+119,2026-08-01 09:45:48,Bought groceries foods at lucky supermarket,40000.0,KHR,10.0,Bank transfer,Food & Beverages,bought groceries foods at lucky supermarket
+120,2026-08-01 14:52:15,game top up,6.0,USD,6.0,Credit / Debit card,Entertainment,game top up
+121,2026-08-01 17:17:26,MLBB diamond top up,7.5,USD,7.5,E-wallet,Entertainment,mlbb diamond top up
+122,2026-08-02 10:21:01,hot latte,3.5,USD,3.5,Cash,Food & Beverages,hot latte
+123,2026-08-02 11:21:20,Fresh fruit at market,2000.0,KHR,0.5,Cash,Food & Beverages,fresh fruit at market
+124,2026-08-02 12:00:17,Rice,1.0,USD,1.0,Cash,Food & Beverages,rice
+125,2026-08-02 13:57:06,fitness club renewal,39.0,USD,39.0,Bank transfer,Health & Personal Care,fitness club renewal
+126,2026-08-02 20:16:42,fish food and aquarium filter,40000.0,KHR,10.0,Credit / Debit card,Shopping,fish food and aquarium filter
+127,2026-08-02 20:46:14,dinner with friend,9.0,USD,9.0,Bank transfer,Entertainment,dinner with friend
+128,2026-08-03 10:47:59,Bought a phone charging cable from online store,4.25,USD,4.25,Bank transfer,Shopping,bought a phone charging cable from online store
+129,2026-08-03 14:10:49,Motorbike wash,40000.0,KHR,10.0,Bank transfer,Transportation,motorbike wash
+130,2026-08-03 14:27:36,facial cleanser and moisturizer,17.0,USD,17.0,Bank transfer,Health & Personal Care,facial cleanser and moisturizer
+131,2026-08-03 15:48:22,electricity and water bill,20.0,USD,20.0,Bank transfer,Bills & Utilities,electricity and water bill
+132,2026-08-03 15:50:46,I eat breakfast,8000.0,KHR,2.0,Bank transfer,Food & Beverages,i eat breakfast
+133,2026-08-04 08:00:51,Buy water at school cafeteria,0.25,USD,0.25,Cash,Food & Beverages,buy water at school cafeteria
+134,2026-08-04 08:04:13,stationery supplies,2000.0,KHR,0.5,Bank transfer,Education,stationery supplies
+135,2026-08-04 12:00:19,electricity and water bill,17.38,USD,17.38,Bank transfer,Bills & Utilities,electricity and water bill
+136,2026-08-04 18:02:53,Daily food,2.5,USD,2.5,E-wallet,Food & Beverages,daily food
+137,2026-08-04 20:05:17,Milk for mocha,4.0,USD,4.0,Bank transfer,Food & Beverages,milk for mocha
+138,2026-08-05 08:51:58,passapp ride to school,12000.0,KHR,3.0,Bank transfer,Transportation,passapp ride to school
+139,2026-08-05 14:36:32,passion fruit juice,5000.0,KHR,1.25,Cash,Food & Beverages,passion fruit juice
+140,2026-08-05 16:42:26,Fish at aquarium shop,18.0,USD,18.0,Cash,Shopping,fish at aquarium shop
+141,2026-08-06 10:25:28,kitchen storage box,40000.0,KHR,10.0,Bank transfer,Shopping,kitchen storage box
+142,2026-08-06 13:36:42,pay for parking fee at school,2000.0,KHR,0.5,Cash,Education,pay for parking fee at school
+143,2026-08-06 14:40:58,buy vigor drink,1.5,USD,1.5,Cash,Food & Beverages,buy vigor drink
+144,2026-08-06 15:47:00,iced caramel macchiato at local cafe,6000.0,KHR,1.5,Bank transfer,Food & Beverages,iced caramel macchiato at local cafe
+145,2026-08-06 17:39:25,Clothe and some useful tool from taobao,15.98,USD,15.98,Bank transfer,Shopping,clothe and some useful tool from taobao
+146,2026-08-06 18:54:08,buy vegetable for cooking,40000.0,KHR,10.0,Bank transfer,Food & Beverages,buy vegetable for cooking
+147,2026-08-06 19:47:12,meatball skewers,8000.0,KHR,2.0,Cash,Food & Beverages,meatball skewers
+148,2026-08-07 08:33:17,drinking water bottle,0.5,USD,0.5,Cash,Food & Beverages,drinking water bottle
+149,2026-08-07 10:22:44,usb cable and adapter,11.7,USD,11.7,Bank transfer,Shopping,usb cable and adapter
+150,2026-08-07 13:36:50,Matcha,2.0,USD,2.0,Bank transfer,Food & Beverages,matcha
+151,2026-08-07 17:58:04,game top up,9.0,USD,9.0,E-wallet,Entertainment,game top up
+152,2026-08-07 19:20:53,snack and bread,2000.0,KHR,0.5,Cash,Food & Beverages,snack and bread
+153,2026-08-08 14:58:19,weekend hangout cafe,8.5,USD,8.5,Bank transfer,Entertainment,weekend hangout cafe
+154,2026-08-09 08:39:26,buying book,14.0,USD,14.0,Cash,Education,buying book
+155,2026-08-09 08:44:24,project materials at shop,8.0,USD,8.0,Cash,Education,project materials at shop
+156,2026-08-09 09:24:44,Household items at supermarket,4.5,USD,4.5,Bank transfer,Shopping,household items at supermarket
+157,2026-08-09 12:42:18,beef noodle soup breakfast,8000.0,KHR,2.0,Bank transfer,Food & Beverages,beef noodle soup breakfast
+158,2026-08-10 13:01:28,Lot of egg for party,10000.0,KHR,2.5,Bank transfer,Food & Beverages,lot of egg for party
+159,2026-08-10 18:10:41,drinking water bottle,3000.0,KHR,0.75,Cash,Food & Beverages,drinking water bottle
+160,2026-08-11 09:06:59,Matcha latte,12000.0,KHR,3.0,Cash,Food & Beverages,matcha latte
+161,2026-08-11 11:31:58,Buy water at school cafeteria,3000.0,KHR,0.75,Cash,Food & Beverages,buy water at school cafeteria
+162,2026-08-11 19:19:05,Buy vegetable for cooking,4.9,USD,4.9,Bank transfer,Food & Beverages,buy vegetable for cooking
+163,2026-08-12 07:16:55,drinking water bottle,1000.0,KHR,0.25,Cash,Food & Beverages,drinking water bottle
+164,2026-08-12 15:54:23,steam game purchase,8.0,USD,8.0,Credit / Debit card,Entertainment,steam game purchase
+165,2026-08-12 19:30:26,electricity and water bill,14.0,USD,14.0,Bank transfer,Bills & Utilities,electricity and water bill
+166,2026-08-13 07:40:53,dinner food,3.0,USD,3.0,Cash,Food & Beverages,dinner food
+167,2026-08-13 07:41:51,Grocery shopping,3.0,USD,3.0,Cash,Food & Beverages,grocery shopping
+168,2026-08-13 08:09:35,passion fruit juice,0.99,USD,0.99,Cash,Food & Beverages,passion fruit juice
+169,2026-08-13 19:21:42,change motor oil,6.0,USD,6.0,Bank transfer,Transportation,change motor oil
+170,2026-08-14 10:55:42,A lemonade tea,1.0,USD,1.0,Cash,Food & Beverages,a lemonade tea
+171,2026-08-14 13:46:30,Buy new toner,6.5,USD,6.5,Credit / Debit card,Health & Personal Care,buy new toner
+172,2026-08-14 15:32:59,iced americano,2.0,USD,2.0,Bank transfer,Food & Beverages,iced americano
+173,2026-08-14 18:08:25,ordered beef noodles via food delivery app,6.0,USD,6.0,Cash,Food & Beverages,ordered beef noodles via food delivery app
+174,2026-08-15 09:54:11,Buy water at school cafeteria,3000.0,KHR,0.75,Cash,Food & Beverages,buy water at school cafeteria
+175,2026-08-15 10:13:35,buy tube coffee regular,1.5,USD,1.5,Bank transfer,Food & Beverages,buy tube coffee regular
+176,2026-08-15 11:23:15,ordered clothes from taobao,24.0,USD,24.0,Credit / Debit card,Shopping,ordered clothes from taobao
+177,2026-08-15 13:10:23,facial cleanser and moisturizer,17.02,USD,17.02,Bank transfer,Health & Personal Care,facial cleanser and moisturizer
+178,2026-08-15 17:15:03,Bought a phone charging cable from online store,18.0,USD,18.0,Cash,Shopping,bought a phone charging cable from online store
+179,2026-08-15 19:00:39,taobao parcel order,44.76,USD,44.76,Credit / Debit card,Shopping,taobao parcel order
+180,2026-08-16 09:12:54,architecture craft supplies,50000.0,KHR,12.5,Bank transfer,Education,architecture craft supplies
+181,2026-08-16 13:03:26,buying lunch at school,3.0,USD,3.0,Bank transfer,Food & Beverages,buying lunch at school
+182,2026-08-16 13:03:32,monthly room rent,139.95,USD,139.95,Bank transfer,Bills & Utilities,monthly room rent
+183,2026-08-16 15:54:15,motorbike oil change,25000.0,KHR,6.25,Cash,Transportation,motorbike oil change
+184,2026-08-16 20:40:33,Matcha,12000.0,KHR,3.0,Cash,Food & Beverages,matcha
+185,2026-08-17 07:52:28,full tank gasoline,4.5,USD,4.5,Bank transfer,Transportation,full tank gasoline
+186,2026-08-17 08:15:54,matcha green tea,3.0,USD,3.0,Bank transfer,Food & Beverages,matcha green tea
+187,2026-08-17 11:58:55,matcha green tea,3.0,USD,3.0,Bank transfer,Food & Beverages,matcha green tea
+188,2026-08-18 07:55:43,Buy a betaine for cat,5.0,USD,5.0,Cash,Health & Personal Care,buy a betaine for cat
+189,2026-08-18 09:50:24,laptop repair service,52.0,USD,52.0,Credit / Debit card,Bills & Utilities,laptop repair service
+190,2026-08-18 11:59:43,Rice,1.0,USD,1.0,Cash,Food & Beverages,rice
+191,2026-08-18 13:52:00,Buy new clothe for work,50.31,USD,50.31,Bank transfer,Shopping,buy new clothe for work
+192,2026-08-18 14:10:02,Bought Food,20000.0,KHR,5.0,Cash,Food & Beverages,bought food
+193,2026-08-18 15:35:18,monthly gym membership,35.0,USD,35.0,Bank transfer,Health & Personal Care,monthly gym membership
+194,2026-08-18 20:28:29,Drinking water bottle,1000.0,KHR,0.25,Cash,Food & Beverages,drinking water bottle
+195,2026-08-18 21:45:18,tissue and laundry detergent,40000.0,KHR,10.0,Cash,Shopping,tissue and laundry detergent
+196,2026-08-18 22:31:06,pharmacy medicine,7.5,USD,7.5,Bank transfer,Health & Personal Care,pharmacy medicine
+197,2026-08-19 15:23:12,sugarcane juice at market,0.25,USD,0.25,Cash,Food & Beverages,sugarcane juice at market
+198,2026-08-19 18:30:16,haircut at salon,8.0,USD,8.0,Cash,Health & Personal Care,haircut at salon
+199,2026-08-19 19:24:16,Sugarcane juice at market,1.0,USD,1.0,Bank transfer,Food & Beverages,sugarcane juice at market
+200,2026-08-20 08:05:58,Bought a phone charging cable from online store,40000.0,KHR,10.0,Bank transfer,Shopping,bought a phone charging cable from online store
+201,2026-08-20 17:54:21,electricity and water bill,29.0,USD,29.0,E-wallet,Bills & Utilities,electricity and water bill
+202,2026-08-20 19:54:51,buy mocha powder,10000.0,KHR,2.5,Credit / Debit card,Food & Beverages,buy mocha powder
+203,2026-08-21 15:32:39,gym day pass and water,12000.0,KHR,3.0,Cash,Health & Personal Care,gym day pass and water
+204,2026-08-21 15:40:30,mango and banana,1.0,USD,1.0,Cash,Food & Beverages,mango and banana
+205,2026-08-22 08:12:42,Home monthly payment,148.0,USD,148.0,Bank transfer,Bills & Utilities,home monthly payment
+206,2026-08-22 09:56:24,yogurt drink,3.0,USD,3.0,Cash,Food & Beverages,yogurt drink
+207,2026-08-22 10:09:20,iced milk coffee,2.0,USD,2.0,Cash,Food & Beverages,iced milk coffee
+208,2026-08-22 11:09:09,spend on buying water,0.5,USD,0.5,Cash,Food & Beverages,spend on buying water
+209,2026-08-22 17:36:47,Home monthly payment,171.27,USD,171.27,Bank transfer,Bills & Utilities,home monthly payment
+210,2026-08-22 17:47:30,Buy mocha powder,10000.0,KHR,2.5,Bank transfer,Food & Beverages,buy mocha powder
+211,2026-08-22 22:04:40,dog shampoo and grooming,2.5,USD,2.5,Cash,Health & Personal Care,dog shampoo and grooming
+212,2026-08-23 12:34:33,casual t-shirt and pants,45.78,USD,45.78,Credit / Debit card,Shopping,casual t shirt and pants
+213,2026-08-23 12:36:56,fried rice lunch,1.25,USD,1.25,Bank transfer,Food & Beverages,fried rice lunch
+214,2026-08-23 13:36:31,spend on buying water,0.99,USD,0.99,Bank transfer,Food & Beverages,spend on buying water
+215,2026-08-23 14:10:28,I eat breakfast,1.0,USD,1.0,Cash,Food & Beverages,i eat breakfast
+216,2026-08-23 14:38:20,chicken rice for lunch,7000.0,KHR,1.75,Bank transfer,Food & Beverages,chicken rice for lunch
+217,2026-08-23 16:25:15,buy paper and writing board,1.25,USD,1.25,Cash,Education,buy paper and writing board
+218,2026-08-23 16:41:20,household items at supermarket,12.0,USD,12.0,Bank transfer,Shopping,household items at supermarket
+219,2026-08-24 09:13:37,Buy water at school cafeteria,1000.0,KHR,0.25,Bank transfer,Food & Beverages,buy water at school cafeteria
+220,2026-08-24 15:54:02,mineral water,3000.0,KHR,0.75,Cash,Food & Beverages,mineral water
+221,2026-08-25 07:41:41,apartment rent payment,167.99,USD,167.99,Bank transfer,Bills & Utilities,apartment rent payment
+222,2026-08-25 15:22:18,iced caramel macchiato at local cafe,8000.0,KHR,2.0,Bank transfer,Food & Beverages,iced caramel macchiato at local cafe
+223,2026-08-26 13:25:40,university parking ticket,0.25,USD,0.25,Cash,Education,university parking ticket
+224,2026-08-26 21:30:40,zto warehouse shipping fee,4.0,USD,4.0,Bank transfer,Shopping,zto warehouse shipping fee
+225,2026-08-27 07:13:33,delivery fee for parcel,8000.0,KHR,2.0,Cash,Shopping,delivery fee for parcel
+226,2026-08-27 11:47:44,street food snack,15000.0,KHR,3.75,Cash,Food & Beverages,street food snack
+227,2026-08-27 12:43:24,change motor oil,18000.0,KHR,4.5,Cash,Transportation,change motor oil
+228,2026-08-27 15:50:30,Smart internet package,1.9,USD,1.9,Bank transfer,Bills & Utilities,smart internet package
+229,2026-08-28 08:17:03,Buy water at school cafeteria,2000.0,KHR,0.5,Cash,Food & Beverages,buy water at school cafeteria
+230,2026-08-28 13:30:41,oat milk carton,7.5,USD,7.5,Cash,Food & Beverages,oat milk carton
+231,2026-08-28 14:50:19,yogurt drink,12000.0,KHR,3.0,Credit / Debit card,Food & Beverages,yogurt drink
+232,2026-08-28 16:40:12,programming textbook,30000.0,KHR,7.5,Cash,Education,programming textbook
+233,2026-08-28 18:26:14,bought ice cream,4000.0,KHR,1.0,Cash,Food & Beverages,bought ice cream
+234,2026-08-28 21:26:04,weekend movie ticket and popcorn,16000.0,KHR,4.0,Cash,Entertainment,weekend movie ticket and popcorn
+235,2026-08-29 10:43:04,english grammar book,7.75,USD,7.75,Bank transfer,Education,english grammar book
+236,2026-08-29 12:04:21,buy vigor drink,0.25,USD,0.25,Cash,Food & Beverages,buy vigor drink
+237,2026-08-29 15:38:27,steam game purchase,4.0,USD,4.0,Bank transfer,Entertainment,steam game purchase
+238,2026-08-29 16:02:19,monthly room rent,127.87,USD,127.87,Bank transfer,Bills & Utilities,monthly room rent
+239,2026-08-29 19:59:56,spend on buying water,1000.0,KHR,0.25,Cash,Food & Beverages,spend on buying water
+240,2026-08-29 20:49:57,spent money for gym,8000.0,KHR,2.0,Bank transfer,Health & Personal Care,spent money for gym
+241,2026-08-30 07:29:44,Coffee,2.5,USD,2.5,Credit / Debit card,Food & Beverages,coffee
+242,2026-08-30 15:38:00,coffee from 66 cafe,1.0,USD,1.0,Bank transfer,Food & Beverages,coffee from 66 cafe
+243,2026-08-30 20:18:42,buy mocha powder,7.5,USD,7.5,Bank transfer,Food & Beverages,buy mocha powder
+244,2026-08-30 22:18:03,weekend movie ticket and popcorn,6.5,USD,6.5,Bank transfer,Entertainment,weekend movie ticket and popcorn
+245,2026-08-31 07:05:13,pay for parking fee at school,0.5,USD,0.5,Cash,Education,pay for parking fee at school
+246,2026-08-31 07:48:24,chicken rice for lunch,3.75,USD,3.75,Cash,Food & Beverages,chicken rice for lunch
+247,2026-08-31 10:24:44,monthly room rent,134.0,USD,134.0,Bank transfer,Bills & Utilities,monthly room rent
+248,2026-08-31 10:35:19,Lot of egg for party,4.0,USD,4.0,Bank transfer,Food & Beverages,lot of egg for party
+249,2026-08-31 13:08:11,ice tea near market,5000.0,KHR,1.25,Bank transfer,Food & Beverages,ice tea near market
+250,2026-09-01 12:52:50,daily gym pass,2.9,USD,2.9,Bank transfer,Health & Personal Care,daily gym pass
+251,2026-09-01 13:48:51,drinking water bottle,1000.0,KHR,0.25,Cash,Food & Beverages,drinking water bottle
+252,2026-09-01 15:54:59,iced latte,8000.0,KHR,2.0,Bank transfer,Food & Beverages,iced latte
+253,2026-09-01 17:46:43,tissue and laundry detergent,40000.0,KHR,10.0,Bank transfer,Shopping,tissue and laundry detergent
+254,2026-09-01 17:50:16,phone internet card,10000.0,KHR,2.5,Bank transfer,Bills & Utilities,phone internet card
+255,2026-09-01 17:51:23,Rice,2.0,USD,2.0,Bank transfer,Food & Beverages,rice
+256,2026-09-01 20:21:57,iced matcha latte,10000.0,KHR,2.5,Cash,Food & Beverages,iced matcha latte
+257,2026-09-01 20:39:48,matcha green tea,3.9,USD,3.9,Credit / Debit card,Food & Beverages,matcha green tea
+258,2026-09-01 21:32:24,fitness club renewal,47.0,USD,47.0,Credit / Debit card,Health & Personal Care,fitness club renewal
+259,2026-09-02 08:11:56,yogurt drink,10000.0,KHR,2.5,Credit / Debit card,Food & Beverages,yogurt drink
+260,2026-09-02 20:07:10,khmer noodle breakfast,8000.0,KHR,2.0,Bank transfer,Food & Beverages,khmer noodle breakfast
+261,2026-09-03 10:20:59,buy vegetable for cooking,6.5,USD,6.5,Bank transfer,Food & Beverages,buy vegetable for cooking
+262,2026-09-04 12:26:37,lip balm and face mask,24.0,USD,24.0,Cash,Health & Personal Care,lip balm and face mask
+263,2026-09-04 15:20:01,delivery fee for parcel,6000.0,KHR,1.5,Bank transfer,Shopping,delivery fee for parcel
+264,2026-09-04 16:08:22,Grab tuk tuk ride,12000.0,KHR,3.0,Bank transfer,Transportation,grab tuk tuk ride
+265,2026-09-04 18:11:29,tissue and laundry detergent,25000.0,KHR,6.25,Cash,Shopping,tissue and laundry detergent
+266,2026-09-05 12:43:01,buy a betaine for cat,1.0,USD,1.0,Bank transfer,Health & Personal Care,buy a betaine for cat
+267,2026-09-05 13:28:33,phone screen repair,75.0,USD,75.0,Bank transfer,Bills & Utilities,phone screen repair
+268,2026-09-05 16:17:24,programming textbook,6.0,USD,6.0,Credit / Debit card,Education,programming textbook
+269,2026-09-06 07:13:20,coffee,3.5,USD,3.5,Bank transfer,Food & Beverages,coffee
+270,2026-09-06 07:51:49,fresh fruit at market,2.5,USD,2.5,Cash,Food & Beverages,fresh fruit at market
+271,2026-09-06 09:41:29,petrol refill at tela,15000.0,KHR,3.75,Cash,Transportation,petrol refill at tela
+272,2026-09-06 13:22:01,change motor oil,25000.0,KHR,6.25,Cash,Transportation,change motor oil
+273,2026-09-06 17:17:03,daily gym pass,2.75,USD,2.75,Bank transfer,Health & Personal Care,daily gym pass
+274,2026-09-06 22:51:46,motorbike brake pad repair,1.0,USD,1.0,Cash,Transportation,motorbike brake pad repair
+275,2026-09-06 22:58:15,weekend hangout cafe,8.0,USD,8.0,Bank transfer,Entertainment,weekend hangout cafe
+276,2026-09-07 07:34:43,I eat breakfast,2.0,USD,2.0,Cash,Food & Beverages,i eat breakfast
+277,2026-09-07 09:21:58,fitness club renewal,44.0,USD,44.0,Bank transfer,Health & Personal Care,fitness club renewal
+278,2026-09-07 10:15:50,spend on buying water,0.75,USD,0.75,Cash,Food & Beverages,spend on buying water
+279,2026-09-07 10:36:02,buy vigor drink,0.5,USD,0.5,Cash,Food & Beverages,buy vigor drink
+280,2026-09-07 13:09:31,Mobile data plan top up,6000.0,KHR,1.5,Bank transfer,Bills & Utilities,mobile data plan top up
+281,2026-09-07 14:32:57,buying lunch at school,2.99,USD,2.99,Cash,Food & Beverages,buying lunch at school
+282,2026-09-07 19:01:54,steam game purchase,3.0,USD,3.0,Bank transfer,Entertainment,steam game purchase
+283,2026-09-07 19:03:15,Mlbb diamond top up,9.5,USD,9.5,Bank transfer,Entertainment,mlbb diamond top up
+284,2026-09-07 20:55:23,refilling gasoline,2.0,USD,2.0,Bank transfer,Transportation,refilling gasoline
+285,2026-09-07 22:43:00,daily gym pass,8000.0,KHR,2.0,Cash,Health & Personal Care,daily gym pass
+286,2026-09-08 08:20:41,Daily food,5.5,USD,5.5,Bank transfer,Food & Beverages,daily food
+287,2026-09-08 09:29:06,milk for mocha,1.75,USD,1.75,Bank transfer,Food & Beverages,milk for mocha
+288,2026-09-08 11:56:38,Food,30000.0,KHR,7.5,Bank transfer,Food & Beverages,food
+289,2026-09-08 14:18:36,change motor oil,25000.0,KHR,6.25,Bank transfer,Transportation,change motor oil
+290,2026-09-08 15:15:03,pet supplies and accessories,16.0,USD,16.0,Bank transfer,Shopping,pet supplies and accessories
+291,2026-09-08 15:58:35,toothpaste and toothbrush,5.5,USD,5.5,Bank transfer,Health & Personal Care,toothpaste and toothbrush
+292,2026-09-08 20:20:31,eating lunch,1.0,USD,1.0,Cash,Food & Beverages,eating lunch
+293,2026-09-08 22:28:02,i bought some clothes for holiday,45.93,USD,45.93,Credit / Debit card,Shopping,i bought some clothes for holiday
+294,2026-09-09 15:58:59,Food,6.0,USD,6.0,Cash,Food & Beverages,food
+295,2026-09-09 17:50:21,delivery fee for parcel,2.9,USD,2.9,Bank transfer,Shopping,delivery fee for parcel
+296,2026-09-09 20:54:32,game top up,7.25,USD,7.25,Bank transfer,Entertainment,game top up
+297,2026-09-10 12:56:46,matcha green tea,12000.0,KHR,3.0,Bank transfer,Food & Beverages,matcha green tea
+298,2026-09-10 14:15:48,toothpaste and toothbrush,3.0,USD,3.0,Cash,Health & Personal Care,toothpaste and toothbrush
+299,2026-09-11 07:26:46,bought phone internet,3.9,USD,3.9,Bank transfer,Bills & Utilities,bought phone internet
+300,2026-09-11 07:41:18,kitchen storage box,13.0,USD,13.0,Bank transfer,Shopping,kitchen storage box
+301,2026-09-11 08:14:49,grab tuk tuk ride,2.5,USD,2.5,Bank transfer,Transportation,grab tuk tuk ride
+302,2026-09-11 11:12:30,street food snack,2.9,USD,2.9,Bank transfer,Food & Beverages,street food snack
+303,2026-09-11 15:39:16,lunch rice and pork,2.0,USD,2.0,Bank transfer,Food & Beverages,lunch rice and pork
+304,2026-09-11 17:25:18,small desk organizer,6.25,USD,6.25,E-wallet,Shopping,small desk organizer
+305,2026-09-11 17:47:01,smart internet package,1.5,USD,1.5,Bank transfer,Bills & Utilities,smart internet package
+306,2026-09-11 19:05:05,motorbike brake pad repair,10.55,USD,10.55,Cash,Transportation,motorbike brake pad repair
+307,2026-09-11 19:05:42,monthly utility bill,34.72,USD,34.72,Bank transfer,Bills & Utilities,monthly utility bill
+308,2026-09-12 08:45:08,small desk organizer,20000.0,KHR,5.0,Cash,Shopping,small desk organizer
+309,2026-09-12 16:56:06,pet medicine and vitamins,5.99,USD,5.99,Cash,Health & Personal Care,pet medicine and vitamins
+310,2026-09-12 20:36:37,grocery,12000.0,KHR,3.0,Bank transfer,Food & Beverages,grocery
+311,2026-09-12 22:15:07,lip balm and face mask,20.0,USD,20.0,Bank transfer,Health & Personal Care,lip balm and face mask
+312,2026-09-13 08:15:08,Mobile data plan top up,4.5,USD,4.5,Cash,Bills & Utilities,mobile data plan top up
+313,2026-09-13 08:39:02,fresh fruit at market,10000.0,KHR,2.5,Cash,Food & Beverages,fresh fruit at market
+314,2026-09-13 14:32:22,Lot of egg for party,4.5,USD,4.5,Cash,Food & Beverages,lot of egg for party
+315,2026-09-13 16:57:54,Buy paper and writing board,1.25,USD,1.25,Bank transfer,Education,buy paper and writing board
+316,2026-09-13 17:50:33,Bought Food,7000.0,KHR,1.75,Cash,Food & Beverages,bought food
+317,2026-09-13 21:31:27,motorbike wash,9.99,USD,9.99,Cash,Transportation,motorbike wash
+318,2026-09-14 07:29:20,fitness club renewal,35.61,USD,35.61,Bank transfer,Health & Personal Care,fitness club renewal
+319,2026-09-14 17:12:10,drinking water bottle,0.5,USD,0.5,Cash,Food & Beverages,drinking water bottle
+320,2026-09-15 10:25:21,motorbike oil change,18000.0,KHR,4.5,Bank transfer,Transportation,motorbike oil change
+321,2026-09-15 15:59:25,fixing motor,10.0,USD,10.0,Cash,Transportation,fixing motor
+322,2026-09-15 18:08:19,Gym day pass and water,2.0,USD,2.0,Cash,Health & Personal Care,gym day pass and water
+323,2026-09-15 19:11:38,Apartment rent payment,120.0,USD,120.0,Bank transfer,Bills & Utilities,apartment rent payment
+324,2026-09-16 11:53:55,yogurt drink,6000.0,KHR,1.5,Bank transfer,Food & Beverages,yogurt drink
+325,2026-09-16 18:41:37,ice tea near market,1.5,USD,1.5,Cash,Food & Beverages,ice tea near market
+326,2026-09-16 19:05:34,apartment rent payment,129.0,USD,129.0,Bank transfer,Bills & Utilities,apartment rent payment
+327,2026-09-17 08:22:53,monthly gym membership,49.0,USD,49.0,Bank transfer,Health & Personal Care,monthly gym membership
+328,2026-09-17 10:44:59,i bought beef meat from market,12000.0,KHR,3.0,Bank transfer,Food & Beverages,i bought beef meat from market
+329,2026-09-17 11:09:22,tissue and laundry detergent,6.0,USD,6.0,Bank transfer,Shopping,tissue and laundry detergent
+330,2026-09-17 14:51:27,stationery supplies,12000.0,KHR,3.0,Cash,Education,stationery supplies
+331,2026-09-17 17:14:27,motorbike wash,10.75,USD,10.75,Cash,Transportation,motorbike wash
+332,2026-09-17 18:13:56,fixing ipad,82.0,USD,82.0,Bank transfer,Bills & Utilities,fixing ipad
+333,2026-09-17 22:59:08,MLBB diamond top up,3.0,USD,3.0,E-wallet,Entertainment,mlbb diamond top up
+334,2026-09-18 12:21:27,phone screen repair,50.0,USD,50.0,Bank transfer,Bills & Utilities,phone screen repair
+335,2026-09-18 14:18:07,i bought smoothies for daily protein,6.0,USD,6.0,Cash,Food & Beverages,i bought smoothies for daily protein
+336,2026-09-18 17:54:51,chicken rice for lunch,2.5,USD,2.5,Bank transfer,Food & Beverages,chicken rice for lunch
+337,2026-09-19 09:25:14,haircut at salon,5.5,USD,5.5,Cash,Health & Personal Care,haircut at salon
+338,2026-09-19 13:35:39,kitchen storage box,40000.0,KHR,10.0,E-wallet,Shopping,kitchen storage box
+339,2026-09-19 16:33:05,toothpaste and toothbrush,7.9,USD,7.9,Cash,Health & Personal Care,toothpaste and toothbrush
+340,2026-09-19 20:43:55,Fish at aquarium shop,9.0,USD,9.0,E-wallet,Shopping,fish at aquarium shop
+341,2026-09-20 07:08:13,snack and bread,10000.0,KHR,2.5,Cash,Food & Beverages,snack and bread
+342,2026-09-20 11:02:01,Coffee,10000.0,KHR,2.5,Bank transfer,Food & Beverages,coffee
+343,2026-09-20 11:44:31,Buy water at school cafeteria,1000.0,KHR,0.25,Bank transfer,Food & Beverages,buy water at school cafeteria
+344,2026-09-20 16:19:40,buy new clothe for work,54.0,USD,54.0,Cash,Shopping,buy new clothe for work
+345,2026-09-20 17:00:34,fixing motor,2.75,USD,2.75,Cash,Transportation,fixing motor
+346,2026-09-20 19:07:53,mineral water,2000.0,KHR,0.5,Cash,Food & Beverages,mineral water
+347,2026-09-20 20:16:23,Movie tickets,16000.0,KHR,4.0,E-wallet,Entertainment,movie tickets
+348,2026-09-21 16:40:36,fitness club renewal,46.0,USD,46.0,Bank transfer,Health & Personal Care,fitness club renewal
+349,2026-09-21 16:59:34,tissue and laundry detergent,11.0,USD,11.0,Bank transfer,Shopping,tissue and laundry detergent
+350,2026-09-21 17:12:52,phone bill top up,4.0,USD,4.0,Bank transfer,Bills & Utilities,phone bill top up
+351,2026-09-22 08:38:05,ordered beef noodles via food delivery app,5.5,USD,5.5,Bank transfer,Food & Beverages,ordered beef noodles via food delivery app
+352,2026-09-22 09:36:56,oat milk carton,12000.0,KHR,3.0,Cash,Food & Beverages,oat milk carton
+353,2026-09-22 15:14:59,household items at supermarket,25000.0,KHR,6.25,Cash,Shopping,household items at supermarket
+354,2026-09-23 07:46:05,printing lecture slides,12000.0,KHR,3.0,Cash,Education,printing lecture slides
+355,2026-09-23 08:57:42,ordered clothes from taobao,34.0,USD,34.0,Credit / Debit card,Shopping,ordered clothes from taobao
+356,2026-09-23 11:17:54,iced latte,10000.0,KHR,2.5,Credit / Debit card,Food & Beverages,iced latte
+357,2026-09-23 13:28:13,Sugarcane juice at market,0.99,USD,0.99,Cash,Food & Beverages,sugarcane juice at market
+358,2026-09-23 14:22:55,iced milk coffee,6000.0,KHR,1.5,Cash,Food & Beverages,iced milk coffee
+359,2026-09-23 14:27:04,monthly utility bill,26.28,USD,26.28,Bank transfer,Bills & Utilities,monthly utility bill
+360,2026-09-23 17:47:18,Spotify subscription,2.5,USD,2.5,Credit / Debit card,Entertainment,spotify subscription
+361,2026-09-24 10:51:46,stationery supplies,12000.0,KHR,3.0,Cash,Education,stationery supplies
+362,2026-09-24 11:26:56,Gym monthly paid at Elite,49.4,USD,49.4,Bank transfer,Health & Personal Care,gym monthly paid at elite
+363,2026-09-24 11:43:49,fixing iPad,115.0,USD,115.0,Bank transfer,Bills & Utilities,fixing ipad
+364,2026-09-24 12:21:33,Sugarcane juice at market,4000.0,KHR,1.0,Cash,Food & Beverages,sugarcane juice at market
+365,2026-09-24 15:06:13,weekend hangout cafe,20000.0,KHR,5.0,Cash,Entertainment,weekend hangout cafe
+366,2026-09-24 18:06:34,PassApp ride to school,7000.0,KHR,1.75,Bank transfer,Transportation,passapp ride to school
+367,2026-09-24 19:09:54,buying lunch at school,10000.0,KHR,2.5,Cash,Food & Beverages,buying lunch at school
+368,2026-09-24 19:23:16,beef noodle soup breakfast,1.9,USD,1.9,Cash,Food & Beverages,beef noodle soup breakfast
+369,2026-09-24 21:03:27,hotpot dinner with friends,60000.0,KHR,15.0,Bank transfer,Entertainment,hotpot dinner with friends
+370,2026-09-25 07:11:22,buying book,5.9,USD,5.9,Cash,Education,buying book
+371,2026-09-25 17:44:05,snack and bread,4000.0,KHR,1.0,Cash,Food & Beverages,snack and bread
+372,2026-09-25 18:36:21,dinner food,6.0,USD,6.0,Cash,Food & Beverages,dinner food
+373,2026-09-25 20:52:19,game top up,7.9,USD,7.9,Bank transfer,Entertainment,game top up
+374,2026-09-25 22:54:47,fitness club renewal,53.0,USD,53.0,Credit / Debit card,Health & Personal Care,fitness club renewal
+375,2026-09-26 08:39:14,full tank gasoline,3.9,USD,3.9,Bank transfer,Transportation,full tank gasoline
+376,2026-09-26 09:45:41,Change motor oil,4.99,USD,4.99,Bank transfer,Transportation,change motor oil
+377,2026-09-26 11:35:39,yogurt drink,12000.0,KHR,3.0,Bank transfer,Food & Beverages,yogurt drink
+378,2026-09-26 11:50:58,Bought phone internet,1.5,USD,1.5,Cash,Bills & Utilities,bought phone internet
+379,2026-09-26 15:34:50,Chicken rice for lunch,2.99,USD,2.99,Cash,Food & Beverages,chicken rice for lunch
+380,2026-09-27 08:11:39,toothpaste and toothbrush,15000.0,KHR,3.75,Cash,Health & Personal Care,toothpaste and toothbrush
+381,2026-09-27 12:27:28,engine oil service,20000.0,KHR,5.0,Bank transfer,Transportation,engine oil service
+382,2026-09-27 15:53:09,engine oil service,25000.0,KHR,6.25,Cash,Transportation,engine oil service
+383,2026-09-27 18:48:07,steam game purchase,9.0,USD,9.0,Credit / Debit card,Entertainment,steam game purchase
+384,2026-09-28 10:53:22,Bought groceries foods at lucky supermarket,7.0,USD,7.0,Credit / Debit card,Food & Beverages,bought groceries foods at lucky supermarket
+385,2026-09-28 13:32:25,snack and bread,2.0,USD,2.0,Cash,Food & Beverages,snack and bread
+386,2026-09-28 16:53:11,kitchen storage box,9.5,USD,9.5,Cash,Shopping,kitchen storage box
+387,2026-09-28 20:12:01,iced latte at cafe,3.5,USD,3.5,Cash,Food & Beverages,iced latte at cafe
+388,2026-09-29 09:32:19,milk for mocha,9.75,USD,9.75,Bank transfer,Food & Beverages,milk for mocha
+389,2026-09-29 15:52:44,ice tea near market,0.5,USD,0.5,Cash,Food & Beverages,ice tea near market
+390,2026-09-29 18:01:48,lunch rice and pork,10000.0,KHR,2.5,Bank transfer,Food & Beverages,lunch rice and pork
+391,2026-09-30 07:27:40,steamed rice and soup,1.9,USD,1.9,Bank transfer,Food & Beverages,steamed rice and soup
+392,2026-09-30 08:11:26,printing lecture slides,2.0,USD,2.0,Cash,Education,printing lecture slides
+393,2026-09-30 09:39:53,buy vegetable for cooking,11.34,USD,11.34,Cash,Food & Beverages,buy vegetable for cooking
+394,2026-09-30 14:19:46,programming textbook,20000.0,KHR,5.0,Cash,Education,programming textbook
+395,2026-10-01 08:17:31,architecture craft supplies,9.0,USD,9.0,Bank transfer,Education,architecture craft supplies
+396,2026-10-01 12:39:20,dinner food,20000.0,KHR,5.0,Bank transfer,Food & Beverages,dinner food
+397,2026-10-01 15:32:48,Food,5.0,USD,5.0,Cash,Food & Beverages,food
+398,2026-10-01 15:44:49,toothpaste and toothbrush,4.5,USD,4.5,Cash,Health & Personal Care,toothpaste and toothbrush
+399,2026-10-01 17:01:59,fixing iPad,54.0,USD,54.0,Cash,Bills & Utilities,fixing ipad
+400,2026-10-01 20:13:49,ordered clothes from taobao,18.74,USD,18.74,Cash,Shopping,ordered clothes from taobao
+401,2026-10-02 13:48:54,street food snack,3.0,USD,3.0,Bank transfer,Food & Beverages,street food snack
+402,2026-10-02 14:37:50,pet supplies and accessories,5.99,USD,5.99,Cash,Shopping,pet supplies and accessories
+403,2026-10-02 16:09:28,laptop repair service,80.0,USD,80.0,Bank transfer,Bills & Utilities,laptop repair service
+404,2026-10-02 20:12:04,hot latte,2.5,USD,2.5,Bank transfer,Food & Beverages,hot latte
+405,2026-10-03 15:07:02,fitness club renewal,55.0,USD,55.0,Credit / Debit card,Health & Personal Care,fitness club renewal
+406,2026-10-04 10:49:03,casual t-shirt and pants,44.0,USD,44.0,Bank transfer,Shopping,casual t shirt and pants
+407,2026-10-04 15:35:57,petrol refill at Tela,4.5,USD,4.5,Cash,Transportation,petrol refill at tela
+408,2026-10-04 15:47:42,Lot of egg for party,3.25,USD,3.25,Bank transfer,Food & Beverages,lot of egg for party
+409,2026-10-04 15:59:23,i bought beef meat from market,5.75,USD,5.75,Bank transfer,Food & Beverages,i bought beef meat from market
+410,2026-10-05 10:03:38,Rice,8000.0,KHR,2.0,Bank transfer,Food & Beverages,rice
+411,2026-10-05 13:30:34,buy paper and writing board,4.0,USD,4.0,Bank transfer,Education,buy paper and writing board
+412,2026-10-05 16:50:46,fitness club renewal,46.04,USD,46.04,Bank transfer,Health & Personal Care,fitness club renewal
+413,2026-10-05 18:13:13,dinner with friend,9.0,USD,9.0,Bank transfer,Entertainment,dinner with friend
+414,2026-10-06 08:27:12,fixing iPad,31.9,USD,31.9,Bank transfer,Bills & Utilities,fixing ipad
+415,2026-10-06 10:36:02,Daily food,2.0,USD,2.0,Credit / Debit card,Food & Beverages,daily food
+416,2026-10-06 14:34:00,weekend movie ticket and popcorn,8.75,USD,8.75,Bank transfer,Entertainment,weekend movie ticket and popcorn
+417,2026-10-06 15:06:43,Movie tickets,24000.0,KHR,6.0,Credit / Debit card,Entertainment,movie tickets
+418,2026-10-06 17:35:50,phone screen repair,129.97,USD,129.97,Bank transfer,Bills & Utilities,phone screen repair
+419,2026-10-06 22:47:50,clothe and some useful tool from taobao,40.0,USD,40.0,E-wallet,Shopping,clothe and some useful tool from taobao
+420,2026-10-07 07:38:26,pay for parking fee at school,0.5,USD,0.5,Cash,Education,pay for parking fee at school
+421,2026-10-07 14:13:34,Ice tea near market,1000.0,KHR,0.25,Cash,Food & Beverages,ice tea near market
+422,2026-10-07 18:47:59,monthly utility bill,25.0,USD,25.0,Bank transfer,Bills & Utilities,monthly utility bill
+423,2026-10-07 19:40:36,iced latte,8000.0,KHR,2.0,Bank transfer,Food & Beverages,iced latte
+424,2026-10-07 19:40:38,monthly utility bill,23.0,USD,23.0,Bank transfer,Bills & Utilities,monthly utility bill
+425,2026-10-08 12:25:03,mango and banana,1.9,USD,1.9,Cash,Food & Beverages,mango and banana
+426,2026-10-08 14:24:31,bought ice cream,2.5,USD,2.5,Cash,Food & Beverages,bought ice cream
+427,2026-10-08 20:22:44,beef noodle soup breakfast,2.5,USD,2.5,Cash,Food & Beverages,beef noodle soup breakfast
+428,2026-10-09 08:10:40,university parking ticket,1000.0,KHR,0.25,Cash,Education,university parking ticket
+429,2026-10-09 13:15:13,buy vigor drink,4000.0,KHR,1.0,Bank transfer,Food & Beverages,buy vigor drink
+430,2026-10-09 13:57:09,fried rice lunch,2.0,USD,2.0,Bank transfer,Food & Beverages,fried rice lunch
+431,2026-10-09 15:23:34,change motor oil,7.5,USD,7.5,Bank transfer,Transportation,change motor oil
+432,2026-10-10 08:11:18,buy mocha powder,12000.0,KHR,3.0,Bank transfer,Food & Beverages,buy mocha powder
+433,2026-10-10 10:06:29,Sugarcane juice at market,1.0,USD,1.0,Cash,Food & Beverages,sugarcane juice at market
+434,2026-10-10 17:34:07,apartment rent payment,125.0,USD,125.0,Bank transfer,Bills & Utilities,apartment rent payment
+435,2026-10-10 17:58:46,eating papaya salad at aeon 1,4.25,USD,4.25,Bank transfer,Food & Beverages,eating papaya salad at aeon 1
+436,2026-10-10 19:11:38,Sugarcane juice at market,0.25,USD,0.25,Cash,Food & Beverages,sugarcane juice at market
+437,2026-10-11 10:04:00,iced americano,2.0,USD,2.0,Bank transfer,Food & Beverages,iced americano
+438,2026-10-11 13:26:44,household items at supermarket,16000.0,KHR,4.0,Cash,Shopping,household items at supermarket
+439,2026-10-11 14:07:26,university parking ticket,0.9,USD,0.9,Cash,Education,university parking ticket
+440,2026-10-11 14:47:19,monthly gym membership,36.0,USD,36.0,Cash,Health & Personal Care,monthly gym membership
+441,2026-10-11 18:57:04,express delivery fee,2.75,USD,2.75,Cash,Shopping,express delivery fee
+442,2026-10-12 08:54:07,household items at supermarket,16000.0,KHR,4.0,Bank transfer,Shopping,household items at supermarket
+443,2026-10-12 09:13:38,Grab tuk tuk ride,1.9,USD,1.9,Bank transfer,Transportation,grab tuk tuk ride
+444,2026-10-12 10:34:47,iced milk coffee,3.9,USD,3.9,Bank transfer,Food & Beverages,iced milk coffee
+445,2026-10-12 20:37:17,i eat breakfast,7000.0,KHR,1.75,Cash,Food & Beverages,i eat breakfast
+446,2026-10-13 07:04:19,coffee from 66 cafe,6000.0,KHR,1.5,Cash,Food & Beverages,coffee from 66 cafe
+447,2026-10-13 07:13:51,taobao parcel order,35.0,USD,35.0,Credit / Debit card,Shopping,taobao parcel order
+448,2026-10-13 15:07:25,daily gym pass,12000.0,KHR,3.0,Cash,Health & Personal Care,daily gym pass
+449,2026-10-13 19:06:40,mineral water,2000.0,KHR,0.5,Cash,Food & Beverages,mineral water
+450,2026-10-14 08:42:24,ordered clothes from taobao,15.0,USD,15.0,E-wallet,Shopping,ordered clothes from taobao
+451,2026-10-14 09:16:04,i bought smoothies for daily protein,9.0,USD,9.0,Bank transfer,Food & Beverages,i bought smoothies for daily protein
+452,2026-10-14 16:38:15,monthly utility bill,20.0,USD,20.0,E-wallet,Bills & Utilities,monthly utility bill
+453,2026-10-15 07:54:25,Pay for parking fee at school,2000.0,KHR,0.5,Cash,Education,pay for parking fee at school
+454,2026-10-15 13:15:46,lunch rice and pork,3.0,USD,3.0,Cash,Food & Beverages,lunch rice and pork
+455,2026-10-15 17:52:15,monthly gym membership,53.0,USD,53.0,Bank transfer,Health & Personal Care,monthly gym membership
+456,2026-10-16 08:45:44,eating lunch,3.5,USD,3.5,Bank transfer,Food & Beverages,eating lunch
+457,2026-10-16 09:19:34,drinking water bottle,1000.0,KHR,0.25,Cash,Food & Beverages,drinking water bottle
+458,2026-10-16 12:38:26,wifi internet monthly bill,20.65,USD,20.65,Bank transfer,Bills & Utilities,wifi internet monthly bill
+459,2026-10-17 07:09:46,fixing iPad,60.0,USD,60.0,Cash,Bills & Utilities,fixing ipad
+460,2026-10-17 09:52:18,matcha,2.5,USD,2.5,Bank transfer,Food & Beverages,matcha
+461,2026-10-17 10:08:38,Bought Maquette to build model at shop,19.33,USD,19.33,Bank transfer,Education,bought maquette to build model at shop
+462,2026-10-17 13:07:40,printing lecture slides,4.5,USD,4.5,Cash,Education,printing lecture slides
+463,2026-10-17 13:45:07,change motor oil,20000.0,KHR,5.0,Bank transfer,Transportation,change motor oil
+464,2026-10-17 14:51:55,motorbike brake pad repair,40000.0,KHR,10.0,Cash,Transportation,motorbike brake pad repair
+465,2026-10-17 19:06:46,fried rice lunch,2.75,USD,2.75,Cash,Food & Beverages,fried rice lunch
+466,2026-10-17 21:19:18,lip balm and face mask,9.5,USD,9.5,Bank transfer,Health & Personal Care,lip balm and face mask
+467,2026-10-18 15:51:41,phone case and screen protector,6.0,USD,6.0,Bank transfer,Shopping,phone case and screen protector
+468,2026-10-18 17:10:27,i bought beef meat from market,6.5,USD,6.5,Bank transfer,Food & Beverages,i bought beef meat from market
+469,2026-10-18 20:23:07,apartment rent payment,147.0,USD,147.0,Bank transfer,Bills & Utilities,apartment rent payment
+470,2026-10-19 10:08:38,coffee,6000.0,KHR,1.5,Cash,Food & Beverages,coffee
+471,2026-10-19 15:39:31,casual t-shirt and pants,39.0,USD,39.0,Credit / Debit card,Shopping,casual t shirt and pants
+472,2026-10-20 14:11:50,buy mocha powder,6.9,USD,6.9,Cash,Food & Beverages,buy mocha powder
+473,2026-10-20 15:09:13,mango and banana,2.5,USD,2.5,Cash,Food & Beverages,mango and banana
+474,2026-10-21 07:57:51,rice,1.5,USD,1.5,Cash,Food & Beverages,rice
+475,2026-10-21 08:29:37,Monthly utility bill,24.0,USD,24.0,Bank transfer,Bills & Utilities,monthly utility bill
+476,2026-10-21 09:51:10,apartment rent payment,122.0,USD,122.0,Bank transfer,Bills & Utilities,apartment rent payment
+477,2026-10-21 11:22:46,facial cleanser and moisturizer,19.57,USD,19.57,Bank transfer,Health & Personal Care,facial cleanser and moisturizer
+478,2026-10-21 12:49:56,sport collection shoes,30.0,USD,30.0,Credit / Debit card,Shopping,sport collection shoes
+479,2026-10-21 15:39:23,An iced latte matcha,3.25,USD,3.25,Bank transfer,Food & Beverages,an iced latte matcha
+480,2026-10-22 07:19:51,Bought ice cream,4000.0,KHR,1.0,Cash,Food & Beverages,bought ice cream
+481,2026-10-22 07:31:35,coffee from 66 cafe,1.0,USD,1.0,Bank transfer,Food & Beverages,coffee from 66 cafe
+482,2026-10-22 08:27:45,Bought an iced latte,12000.0,KHR,3.0,Cash,Food & Beverages,bought an iced latte
+483,2026-10-22 10:37:43,ice tea near market,1.99,USD,1.99,Bank transfer,Food & Beverages,ice tea near market
+484,2026-10-22 15:54:10,Bought Food,4.9,USD,4.9,Cash,Food & Beverages,bought food
+485,2026-10-22 17:23:55,Hot latte,1.0,USD,1.0,Cash,Food & Beverages,hot latte
+486,2026-10-22 18:41:29,household items at supermarket,5.0,USD,5.0,Bank transfer,Shopping,household items at supermarket
+487,2026-10-23 07:11:38,tissue and laundry detergent,25000.0,KHR,6.25,Cash,Shopping,tissue and laundry detergent
+488,2026-10-23 10:42:04,Milk for mocha,5.75,USD,5.75,Cash,Food & Beverages,milk for mocha
+489,2026-10-23 13:02:46,a lemonade tea,0.25,USD,0.25,Cash,Food & Beverages,a lemonade tea
+490,2026-10-23 15:06:03,Matcha,3.0,USD,3.0,Cash,Food & Beverages,matcha
+491,2026-10-23 18:23:48,matcha green tea,8000.0,KHR,2.0,Bank transfer,Food & Beverages,matcha green tea
+492,2026-10-24 07:48:44,architecture craft supplies,17.0,USD,17.0,Cash,Education,architecture craft supplies
+493,2026-10-24 12:14:57,grocery shopping,10.48,USD,10.48,Bank transfer,Food & Beverages,grocery shopping
+494,2026-10-24 13:34:17,buy water at school cafeteria,0.5,USD,0.5,Bank transfer,Food & Beverages,buy water at school cafeteria
+495,2026-10-24 14:28:42,food,4.5,USD,4.5,Bank transfer,Food & Beverages,food
+496,2026-10-24 15:51:09,matcha green tea,8000.0,KHR,2.0,Cash,Food & Beverages,matcha green tea
+497,2026-10-24 17:32:37,toothpaste and toothbrush,4.0,USD,4.0,Bank transfer,Health & Personal Care,toothpaste and toothbrush
+498,2026-10-24 20:34:06,I eat breakfast,1.0,USD,1.0,Cash,Food & Beverages,i eat breakfast
+499,2026-10-24 21:47:22,household items at supermarket,8.5,USD,8.5,Bank transfer,Shopping,household items at supermarket
+500,2026-10-24 22:33:09,motorbike oil change,25000.0,KHR,6.25,Cash,Transportation,motorbike oil change
+501,2026-10-25 07:15:38,fresh fruit at market,2.5,USD,2.5,Cash,Food & Beverages,fresh fruit at market
+502,2026-10-25 08:23:07,phone internet card,1.0,USD,1.0,Bank transfer,Bills & Utilities,phone internet card
+503,2026-10-25 10:31:27,English grammar book,20000.0,KHR,5.0,Credit / Debit card,Education,english grammar book
+504,2026-10-25 12:57:43,Grab tuk tuk ride,5000.0,KHR,1.25,Bank transfer,Transportation,grab tuk tuk ride
+505,2026-10-25 19:48:22,express delivery fee,3.0,USD,3.0,Cash,Shopping,express delivery fee
+506,2026-10-25 19:53:17,ordered beef noodles via food delivery app,3.5,USD,3.5,Bank transfer,Food & Beverages,ordered beef noodles via food delivery app
+507,2026-10-26 10:18:19,apartment rent payment,170.31,USD,170.31,Bank transfer,Bills & Utilities,apartment rent payment
+508,2026-10-26 11:36:29,buy vigor drink,0.75,USD,0.75,Cash,Food & Beverages,buy vigor drink
+509,2026-10-26 15:06:13,PassApp ride to school,12000.0,KHR,3.0,E-wallet,Transportation,passapp ride to school
+510,2026-10-26 17:08:25,Passion fruit juice,1.0,USD,1.0,Cash,Food & Beverages,passion fruit juice
+511,2026-10-26 17:46:36,eating papaya salad at aeon 1,2.5,USD,2.5,Cash,Food & Beverages,eating papaya salad at aeon 1
+512,2026-10-27 08:05:49,bought ice cream,2.5,USD,2.5,Bank transfer,Food & Beverages,bought ice cream
+513,2026-10-27 11:27:09,wifi internet monthly bill,20.0,USD,20.0,Bank transfer,Bills & Utilities,wifi internet monthly bill
+514,2026-10-27 12:45:29,ice tea near market,3000.0,KHR,0.75,Cash,Food & Beverages,ice tea near market
+515,2026-10-28 10:52:29,printing lecture slides,2.0,USD,2.0,Cash,Education,printing lecture slides
+516,2026-10-28 13:10:38,skincare,16.35,USD,16.35,E-wallet,Health & Personal Care,skincare
+517,2026-10-28 13:21:01,fried rice lunch,1.99,USD,1.99,Cash,Food & Beverages,fried rice lunch
+518,2026-10-28 18:17:49,hot latte,8000.0,KHR,2.0,Cash,Food & Beverages,hot latte
+519,2026-10-28 20:11:36,i bought beef meat from market,40000.0,KHR,10.0,Credit / Debit card,Food & Beverages,i bought beef meat from market
+520,2026-10-29 10:04:54,Sugarcane juice at market,3000.0,KHR,0.75,Cash,Food & Beverages,sugarcane juice at market
+521,2026-10-30 09:54:45,motorbike brake pad repair,5000.0,KHR,1.25,Bank transfer,Transportation,motorbike brake pad repair
+522,2026-10-30 20:45:43,beef noodle soup breakfast,2.0,USD,2.0,Cash,Food & Beverages,beef noodle soup breakfast
+523,2026-10-31 07:37:23,university parking ticket,0.5,USD,0.5,Cash,Education,university parking ticket
+524,2026-10-31 10:48:36,Daily food,5.75,USD,5.75,Cash,Food & Beverages,daily food
+525,2026-10-31 13:45:51,drinking water bottle,0.9,USD,0.9,Bank transfer,Food & Beverages,drinking water bottle
+526,2026-10-31 14:53:27,ride hailing trip,7000.0,KHR,1.75,Bank transfer,Transportation,ride hailing trip
+527,2026-10-31 20:03:39,lunch rice and pork,2.0,USD,2.0,Cash,Food & Beverages,lunch rice and pork
+528,2026-11-01 07:22:54,PassApp ride to school,1.9,USD,1.9,Bank transfer,Transportation,passapp ride to school
+529,2026-11-01 07:25:38,express delivery fee,1.75,USD,1.75,Bank transfer,Shopping,express delivery fee
+530,2026-11-01 07:32:50,spend on buying water,0.25,USD,0.25,Cash,Food & Beverages,spend on buying water
+531,2026-11-01 07:48:11,kitchen storage box,4.5,USD,4.5,Cash,Shopping,kitchen storage box
+532,2026-11-01 10:23:53,buy fruit,1.5,USD,1.5,Cash,Food & Beverages,buy fruit
+533,2026-11-01 15:53:27,iced latte at cafe,2.5,USD,2.5,Bank transfer,Food & Beverages,iced latte at cafe
+534,2026-11-01 19:40:28,buy a betaine for cat,4.5,USD,4.5,Cash,Health & Personal Care,buy a betaine for cat
+535,2026-11-02 07:06:42,Tire puncture fix,1.0,USD,1.0,Cash,Transportation,tire puncture fix
+536,2026-11-02 09:05:57,buy mocha powder,12.0,USD,12.0,Cash,Food & Beverages,buy mocha powder
+537,2026-11-02 10:02:34,toothpaste and toothbrush,15000.0,KHR,3.75,Cash,Health & Personal Care,toothpaste and toothbrush
+538,2026-11-02 10:47:52,buy vegetable for cooking,6.0,USD,6.0,Bank transfer,Food & Beverages,buy vegetable for cooking
+539,2026-11-02 13:40:48,Skincare,19.0,USD,19.0,Bank transfer,Health & Personal Care,skincare
+540,2026-11-02 15:30:14,fresh fruit at market,8000.0,KHR,2.0,Bank transfer,Food & Beverages,fresh fruit at market
+541,2026-11-02 18:02:44,Grab tuk tuk ride,3.0,USD,3.0,Cash,Transportation,grab tuk tuk ride
+542,2026-11-03 17:48:48,shampoo and body wash,15000.0,KHR,3.75,Bank transfer,Health & Personal Care,shampoo and body wash
+543,2026-11-03 18:09:04,ZTO warehouse shipping fee,2.0,USD,2.0,Cash,Shopping,zto warehouse shipping fee
+544,2026-11-04 10:17:36,yogurt drink,4.5,USD,4.5,Bank transfer,Food & Beverages,yogurt drink
+545,2026-11-04 17:48:27,passion fruit juice,1.0,USD,1.0,Bank transfer,Food & Beverages,passion fruit juice
+546,2026-11-04 18:41:01,Bought Food,10000.0,KHR,2.5,Bank transfer,Food & Beverages,bought food
+547,2026-11-04 19:20:43,drinking water bottle,0.5,USD,0.5,Cash,Food & Beverages,drinking water bottle
+548,2026-11-05 07:42:16,buy paper and writing board,4.9,USD,4.9,Bank transfer,Education,buy paper and writing board
+549,2026-11-05 10:23:26,steamed rice and soup,1.75,USD,1.75,Bank transfer,Food & Beverages,steamed rice and soup
+550,2026-11-05 11:46:07,Gas for motorbike,5.5,USD,5.5,Bank transfer,Transportation,gas for motorbike
+551,2026-11-05 18:58:43,buying lunch at school,2.9,USD,2.9,Cash,Food & Beverages,buying lunch at school
+552,2026-11-06 07:01:28,buy tube coffee regular,8000.0,KHR,2.0,Cash,Food & Beverages,buy tube coffee regular
+553,2026-11-06 09:46:23,Spend on buying water,3000.0,KHR,0.75,Bank transfer,Food & Beverages,spend on buying water
+554,2026-11-06 13:07:36,wifi internet monthly bill,16.0,USD,16.0,Bank transfer,Bills & Utilities,wifi internet monthly bill
+555,2026-11-07 01:38:05,buying book,3.5,USD,3.5,Cash,Education,buying book
+556,2026-11-07 01:38:05,buying lunch at school,1.5,USD,1.5,Bank transfer,Food & Beverages,buying lunch at school
+557,2026-11-07 01:38:05,milk for mocha,3.0,USD,3.0,Bank transfer,Food & Beverages,milk for mocha
+558,2026-11-07 01:57:16,Clothe and some useful tool from taobao,37.42,USD,37.42,Credit / Debit card,Shopping,clothe and some useful tool from taobao
+559,2026-11-07 01:57:16,Buy new toner,10.9,USD,10.9,Cash,Health & Personal Care,buy new toner
+560,2026-11-07 01:57:16,Home monthly payment,170.0,USD,170.0,Bank transfer,Bills & Utilities,home monthly payment
+561,2026-11-07 07:32:22,Rice,1.5,USD,1.5,Bank transfer,Food & Beverages,rice
+562,2026-11-07 07:32:22,Matcha,3.5,USD,3.5,Bank transfer,Food & Beverages,matcha
+563,2026-11-07 07:32:22,Grocery,3.0,USD,3.0,Bank transfer,Food & Beverages,grocery
+564,2026-11-07 07:36:13,matcha green tea,2.0,USD,2.0,Bank transfer,Food & Beverages,matcha green tea
+565,2026-11-07 09:22:54,pet medicine and vitamins,5000.0,KHR,1.25,Cash,Health & Personal Care,pet medicine and vitamins
+566,2026-11-07 09:55:52,coffee,4.0,USD,4.0,Cash,Food & Beverages,coffee
+567,2026-11-07 09:55:52,I eat breakfast,1.88,USD,1.88,Cash,Food & Beverages,i eat breakfast
+568,2026-11-07 09:55:52,buy tube coffee regular,2.43,USD,2.43,Cash,Food & Beverages,buy tube coffee regular
+569,2026-11-07 09:56:48,Coffe,3.0,USD,3.0,Bank transfer,Food & Beverages,coffe
+570,2026-11-07 09:56:48,"Coffe shoes , clothes",3.0,USD,3.0,Bank transfer,Shopping,coffe shoes clothes
+571,2026-11-07 09:56:48,Coffee sport collection shoes,100.0,USD,100.0,Bank transfer,Shopping,coffee sport collection shoes
+572,2026-11-07 10:05:46,Fish at aquarium shop,100.0,USD,100.0,Bank transfer,Shopping,fish at aquarium shop
+573,2026-11-07 10:05:46,Fish at aquarium shop,10.0,USD,10.0,E-wallet,Shopping,fish at aquarium shop
+574,2026-11-07 10:05:46,Fish at aquarium shop,10.0,USD,10.0,E-wallet,Shopping,fish at aquarium shop
+575,2026-11-07 10:32:57,Rice,7000.0,KHR,1.75,Cash,Food & Beverages,rice
+576,2026-11-07 10:32:57,Food,7000.0,KHR,1.75,Cash,Food & Beverages,food
+577,2026-11-07 10:32:57,Food,7000.0,KHR,1.75,Cash,Food & Beverages,food
+578,2026-11-07 10:41:17,Gym monthly paid at Elite,50.0,USD,50.0,Bank transfer,Health & Personal Care,gym monthly paid at elite
+579,2026-11-07 10:41:17,change motor oil,5.0,USD,5.0,Bank transfer,Transportation,change motor oil
+580,2026-11-07 10:41:17,Buy water at school cafeteria,2000.0,KHR,0.5,Cash,Food & Beverages,buy water at school cafeteria
+581,2026-11-07 10:49:06,Lot of egg for party,3.0,USD,3.0,Cash,Food & Beverages,lot of egg for party
+582,2026-11-07 11:06:49,Bought an iced latte,1.5,USD,1.5,Cash,Food & Beverages,bought an iced latte
+583,2026-11-07 11:06:49,Coffee,2.25,USD,2.25,Cash,Food & Beverages,coffee
+584,2026-11-07 11:06:49,An iced latte matcha,2.9,USD,2.9,Cash,Food & Beverages,an iced latte matcha
+585,2026-11-07 14:22:42,"Food, maquette, coffee",15.0,USD,15.0,Cash,Food & Beverages,food maquette coffee
+586,2026-11-07 14:22:42,Bought Maquette to build the house & building at the shop,15.0,USD,15.0,Bank transfer,Education,bought maquette to build the house building at the shop
+587,2026-11-07 14:22:42,I bought everything that I needed at the shop,25.0,USD,25.0,Cash,Education,i bought everything that i needed at the shop
+588,2026-11-07 15:12:57,rice,10000.0,KHR,2.5,Cash,Food & Beverages,rice
+589,2026-11-07 15:34:18,Bought water,2000.0,KHR,0.5,Cash,Food & Beverages,bought water
+590,2026-11-07 15:34:18,Bought Food,5000.0,KHR,1.25,Cash,Food & Beverages,bought food
+591,2026-11-07 15:34:18,Bought matcha,6000.0,KHR,1.5,Cash,Food & Beverages,bought matcha
+592,2026-11-07 18:04:43,Buy new toner,7.5,USD,7.5,Bank transfer,Health & Personal Care,buy new toner
+593,2026-11-07 18:40:50,Sugarcane juice at market,0.5,USD,0.5,Cash,Food & Beverages,sugarcane juice at market
+594,2026-11-07 18:40:50,Lot of egg for party,2.5,USD,2.5,Cash,Food & Beverages,lot of egg for party
+595,2026-11-07 18:40:50,Spotify subscription,1.69,USD,1.69,Credit / Debit card,Entertainment,spotify subscription
+596,2026-11-07 18:45:35,Daily food,4.5,USD,4.5,Bank transfer,Food & Beverages,daily food
+597,2026-11-07 18:45:35,Food to eat and coffee from 66 cafe,3.5,USD,3.5,Bank transfer,Food & Beverages,food to eat and coffee from 66 cafe
+598,2026-11-07 19:45:20,Taobao clothe shopping,23.87,USD,23.87,Credit / Debit card,Shopping,taobao clothe shopping
+599,2026-11-07 19:45:20,Holiday buffet time,7.8,USD,7.8,Bank transfer,Entertainment,holiday buffet time
+600,2026-11-07 19:45:20,Grocery shopping,8.5,USD,8.5,Cash,Food & Beverages,grocery shopping
+601,2026-11-07 19:53:29,yogurt drink,11.0,USD,11.0,Bank transfer,Food & Beverages,yogurt drink
+602,2026-11-07 20:37:18,Transportation,5.0,USD,5.0,Bank transfer,Transportation,transportation
+603,2026-11-07 20:37:18,Buy food,2.5,USD,2.5,Cash,Food & Beverages,buy food
+604,2026-11-07 20:37:18,Skincare,20.0,USD,20.0,Bank transfer,Health & Personal Care,skincare
+605,2026-11-07 23:47:26,gas,3.0,USD,3.0,Bank transfer,Transportation,gas
+606,2026-11-07 23:47:26,phone bill top up,1.0,USD,1.0,Bank transfer,Bills & Utilities,phone bill top up
+607,2026-11-07 23:47:26,Bought groceries foods at lucky supermarket,5.0,USD,5.0,Bank transfer,Food & Beverages,bought groceries foods at lucky supermarket
+608,2026-11-08 07:04:25,buy vigor drink,0.25,USD,0.25,Cash,Food & Beverages,buy vigor drink
+609,2026-11-08 15:09:41,phone internet card,2.0,USD,2.0,Bank transfer,Bills & Utilities,phone internet card
+610,2026-11-08 15:09:41,i bought smoothies for daily protein,1.5,USD,1.5,Bank transfer,Food & Beverages,i bought smoothies for daily protein
+611,2026-11-08 15:09:41,i bought some clothes for holiday,10.0,USD,10.0,Bank transfer,Shopping,i bought some clothes for holiday
+612,2026-11-08 15:12:12,i bought beef meat from market.,5.0,USD,5.0,Bank transfer,Food & Beverages,i bought beef meat from market
+613,2026-11-08 15:12:12,spent money for gym,2.0,USD,2.0,Cash,Health & Personal Care,spent money for gym
+614,2026-11-08 15:12:12,refilling gasoline,3.5,USD,3.5,Bank transfer,Transportation,refilling gasoline
+615,2026-11-08 19:27:29,Lot of egg for party,2.0,USD,2.0,Cash,Food & Beverages,lot of egg for party
+616,2026-11-08 20:05:16,Khmer noodle breakfast,2.0,USD,2.0,Cash,Food & Beverages,khmer noodle breakfast
+617,2026-11-09 09:20:02,dog shampoo and grooming,2.0,USD,2.0,Cash,Health & Personal Care,dog shampoo and grooming
+618,2026-11-09 14:03:55,gym day pass and water,3.5,USD,3.5,Cash,Health & Personal Care,gym day pass and water
+619,2026-11-09 18:43:42,Movie tickets,3.0,USD,3.0,Bank transfer,Entertainment,movie tickets
+620,2026-11-09 18:43:42,Matcha latte,2.0,USD,2.0,Bank transfer,Food & Beverages,matcha latte
+621,2026-11-09 18:43:42,Food,2.5,USD,2.5,Bank transfer,Food & Beverages,food
+622,2026-11-09 22:22:54,Bought phone internet,1.5,USD,1.5,Bank transfer,Bills & Utilities,bought phone internet
+623,2026-11-10 08:47:36,fresh fruit at market,8000.0,KHR,2.0,Bank transfer,Food & Beverages,fresh fruit at market
+624,2026-11-10 13:32:28,eating lunch,2.0,USD,2.0,Cash,Food & Beverages,eating lunch
+625,2026-11-10 13:32:28,gasolin at total,3.0,USD,3.0,Bank transfer,Transportation,gasolin at total
+626,2026-11-10 13:32:28,a lemonade tea,1.0,USD,1.0,Cash,Food & Beverages,a lemonade tea
+627,2026-11-10 13:34:03,eating papaya salad at aeon 1,1.5,USD,1.5,Bank transfer,Food & Beverages,eating papaya salad at aeon 1
+628,2026-11-10 13:34:03,buy vegetable for cooking,5.0,USD,5.0,Cash,Food & Beverages,buy vegetable for cooking
+629,2026-11-10 13:34:03,fixing iPad,130.0,USD,130.0,Bank transfer,Bills & Utilities,fixing ipad
+630,2026-11-10 13:35:25,spend on buying water,0.5,USD,0.5,Cash,Food & Beverages,spend on buying water
+631,2026-11-10 13:35:25,bought phone internet,2.0,USD,2.0,Bank transfer,Bills & Utilities,bought phone internet
+632,2026-11-10 13:35:25,bought ice cream,0.5,USD,0.5,Cash,Food & Beverages,bought ice cream
+633,2026-11-10 13:37:17,buy fruit,5000.0,KHR,1.25,Cash,Food & Beverages,buy fruit
+634,2026-11-10 13:37:17,ice tea near market,1000.0,KHR,0.25,Cash,Food & Beverages,ice tea near market
+635,2026-11-10 13:37:17,pay for online delivery,2.0,USD,2.0,Bank transfer,Shopping,pay for online delivery
+636,2026-11-10 13:39:33,dinner with friend,5.0,USD,5.0,Bank transfer,Entertainment,dinner with friend
+637,2026-11-10 13:39:33,netflex subscription,3.0,USD,3.0,Credit / Debit card,Entertainment,netflex subscription
+638,2026-11-10 13:39:33,pay for parking fee at school,500.0,KHR,0.12,Cash,Education,pay for parking fee at school
+639,2026-11-10 13:41:11,buy mocha powder,12.0,USD,12.0,Bank transfer,Food & Beverages,buy mocha powder
+640,2026-11-10 13:41:11,buy new clothe for work,50.0,USD,50.0,Credit / Debit card,Shopping,buy new clothe for work
+641,2026-11-10 13:41:11,buy a betaine for cat,2000.0,KHR,0.5,Cash,Health & Personal Care,buy a betaine for cat
+642,2026-11-10 13:42:47,buy vigor drink,3000.0,KHR,0.75,Cash,Food & Beverages,buy vigor drink
+643,2026-11-10 13:42:47,fixing motor,25000.0,KHR,6.25,Cash,Transportation,fixing motor
+644,2026-11-10 13:42:47,buy paper and writing board,3.3,USD,3.3,Bank transfer,Education,buy paper and writing board
+645,2026-11-10 13:42:49,Bought an iced caramel macchiato at a local cafe,4.25,USD,4.25,Bank transfer,Food & Beverages,bought an iced caramel macchiato at a local cafe
+646,2026-11-10 13:42:49,Ordered a bowl of beef noodles via food delivery app,30000.0,KHR,7.5,Cash,Food & Beverages,ordered a bowl of beef noodles via food delivery app
+647,2026-11-10 13:42:49,Bought a phone charging cable from an online retail store,15.0,USD,15.0,Cash,Shopping,bought a phone charging cable from an online retail store
+648,2026-11-10 17:06:41,yogurt drink,7.5,USD,7.5,Cash,Food & Beverages,yogurt drink
+649,2026-11-10 18:56:16,fresh fruit at market,2.5,USD,2.5,Cash,Food & Beverages,fresh fruit at market
+650,2026-11-10 19:08:00,drinking water bottle,0.5,USD,0.5,Cash,Food & Beverages,drinking water bottle
+651,2026-11-10 22:31:02,casual t-shirt and pants,37.0,USD,37.0,Cash,Shopping,casual t shirt and pants
+652,2026-11-11 09:15:06,meatball skewers,3.5,USD,3.5,Cash,Food & Beverages,meatball skewers
+653,2026-11-11 09:26:22,pay for parking fee at school,500.0,KHR,0.12,Cash,Education,pay for parking fee at school
+654,2026-11-11 13:50:22,passion fruit juice,0.25,USD,0.25,Cash,Food & Beverages,passion fruit juice
+655,2026-11-12 09:07:41,spend on buying water,0.9,USD,0.9,Cash,Food & Beverages,spend on buying water
+656,2026-11-12 20:34:47,iced latte at cafe,2.5,USD,2.5,Bank transfer,Food & Beverages,iced latte at cafe
+657,2026-11-13 07:27:48,pet supplies and accessories,24.67,USD,24.67,Cash,Shopping,pet supplies and accessories
+658,2026-11-13 13:13:55,dinner food,3.9,USD,3.9,Cash,Food & Beverages,dinner food
+659,2026-11-13 14:14:42,Home monthly payment,162.61,USD,162.61,Bank transfer,Bills & Utilities,home monthly payment
+660,2026-11-13 20:00:21,Matcha,12000.0,KHR,3.0,Bank transfer,Food & Beverages,matcha
+661,2026-11-14 14:19:25,spent money for gym,4.99,USD,4.99,Bank transfer,Health & Personal Care,spent money for gym
+662,2026-11-15 07:13:12,pay for parking fee at school,0.5,USD,0.5,Bank transfer,Education,pay for parking fee at school
+663,2026-11-15 08:01:59,coffee,3.25,USD,3.25,Cash,Food & Beverages,coffee
+664,2026-11-15 11:17:23,grocery shopping,8.5,USD,8.5,Cash,Food & Beverages,grocery shopping
+665,2026-11-15 17:51:33,buy vigor drink,1.0,USD,1.0,Cash,Food & Beverages,buy vigor drink
+666,2026-11-16 07:25:01,ice tea near market,1.5,USD,1.5,Cash,Food & Beverages,ice tea near market
+667,2026-11-16 15:00:42,Skincare,23.87,USD,23.87,Bank transfer,Health & Personal Care,skincare
+668,2026-11-16 16:56:12,monthly gym membership,36.0,USD,36.0,Credit / Debit card,Health & Personal Care,monthly gym membership
+669,2026-11-16 20:54:15,ride hailing trip,3.0,USD,3.0,Cash,Transportation,ride hailing trip
+670,2026-11-16 21:35:12,ordered clothes from taobao,22.0,USD,22.0,Credit / Debit card,Shopping,ordered clothes from taobao
+671,2026-11-17 11:41:16,petrol refill at Tela,15000.0,KHR,3.75,Bank transfer,Transportation,petrol refill at tela
+672,2026-11-17 12:20:53,Delivery fee for parcel,4.5,USD,4.5,E-wallet,Shopping,delivery fee for parcel
+673,2026-11-17 12:21:31,mineral water,1000.0,KHR,0.25,Cash,Food & Beverages,mineral water
+674,2026-11-17 13:38:16,Bought a phone charging cable from online store,12000.0,KHR,3.0,Bank transfer,Shopping,bought a phone charging cable from online store
+675,2026-11-17 14:33:52,Home monthly payment,135.91,USD,135.91,Bank transfer,Bills & Utilities,home monthly payment
+676,2026-11-17 17:43:32,lunch rice and pork,2.25,USD,2.25,Cash,Food & Beverages,lunch rice and pork
+677,2026-11-17 18:39:01,chicken rice for lunch,1.99,USD,1.99,Cash,Food & Beverages,chicken rice for lunch
+678,2026-11-18 08:44:21,oat milk carton,12.0,USD,12.0,Credit / Debit card,Food & Beverages,oat milk carton
+679,2026-11-18 14:17:24,buy mocha powder,4.5,USD,4.5,Bank transfer,Food & Beverages,buy mocha powder
+680,2026-11-18 20:20:07,daily gym pass,4.0,USD,4.0,Cash,Health & Personal Care,daily gym pass
+681,2026-11-19 21:57:04,Dog shampoo and grooming,1.9,USD,1.9,Cash,Health & Personal Care,dog shampoo and grooming
+682,2026-11-20 12:14:04,iced latte,6000.0,KHR,1.5,Cash,Food & Beverages,iced latte
+683,2026-11-20 13:20:41,mango and banana,1.9,USD,1.9,Cash,Food & Beverages,mango and banana
+684,2026-11-20 17:10:56,MLBB diamond top up,4.0,USD,4.0,Bank transfer,Entertainment,mlbb diamond top up
+685,2026-11-20 17:25:40,lip balm and face mask,11.0,USD,11.0,Credit / Debit card,Health & Personal Care,lip balm and face mask
+686,2026-11-20 20:59:36,Movie tickets,6.5,USD,6.5,Bank transfer,Entertainment,movie tickets
+687,2026-11-20 22:35:20,toothpaste and toothbrush,8.5,USD,8.5,Bank transfer,Health & Personal Care,toothpaste and toothbrush
+688,2026-11-21 11:56:51,wifi internet monthly bill,21.0,USD,21.0,Bank transfer,Bills & Utilities,wifi internet monthly bill
+689,2026-11-21 13:27:31,a lemonade tea,1.25,USD,1.25,Cash,Food & Beverages,a lemonade tea
+690,2026-11-21 19:04:34,weekend hangout cafe,11.0,USD,11.0,Credit / Debit card,Entertainment,weekend hangout cafe
+691,2026-11-21 19:50:22,Buy water at school cafeteria,2000.0,KHR,0.5,Cash,Food & Beverages,buy water at school cafeteria
+692,2026-11-22 08:07:46,stationery supplies,3.25,USD,3.25,Cash,Education,stationery supplies
+693,2026-11-22 12:03:19,buying lunch at school,3.5,USD,3.5,Cash,Food & Beverages,buying lunch at school
+694,2026-11-22 13:12:31,mango and banana,2.5,USD,2.5,Bank transfer,Food & Beverages,mango and banana
+695,2026-11-22 13:33:41,eating papaya salad at aeon 1,3.0,USD,3.0,Bank transfer,Food & Beverages,eating papaya salad at aeon 1
+696,2026-11-22 15:49:26,game top up,7.99,USD,7.99,Bank transfer,Entertainment,game top up
+697,2026-11-22 17:20:27,buy mocha powder,6000.0,KHR,1.5,Cash,Food & Beverages,buy mocha powder
+698,2026-11-22 20:11:05,milk for mocha,6000.0,KHR,1.5,Bank transfer,Food & Beverages,milk for mocha
+699,2026-11-22 20:33:55,Holiday buffet time,20000.0,KHR,5.0,Cash,Entertainment,holiday buffet time
+700,2026-11-22 20:52:07,coffee,2.99,USD,2.99,Bank transfer,Food & Beverages,coffee
