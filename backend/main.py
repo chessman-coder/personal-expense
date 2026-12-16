@@ -1,13 +1,20 @@
 
 from pathlib import Path
+from typing import Literal
 
 import joblib
+
 from fastapi import FastAPI, HTTPException, Depends
 from fastapi.middleware.cors import CORSMiddleware
-from pydantic import BaseModel
+from pydantic import BaseModel, Field
 from sqlalchemy.orm import Session
 
-from .database import Expense, create_tables, get_db
+from .database import (
+    Expense,
+    Budget,
+    create_tables,
+    get_db
+)
 
 
 # -----------------------------
@@ -28,9 +35,9 @@ model = joblib.load(MODEL_PATH)
 # -----------------------------
 
 app = FastAPI(
-    title="Personal Expense Classification API",
-    description="API for predicting personal expense categories.",
-    version="1.0.0"
+    title="Spendly API",
+    description="ML-powered personal expense tracking API.",
+    version="1.1.0"
 )
 
 app.add_middleware(
@@ -45,7 +52,7 @@ app.add_middleware(
 )
 
 
-# Create database table
+# Create database tables
 create_tables()
 
 
@@ -61,6 +68,13 @@ class ExpenseRequest(BaseModel):
 
 class CorrectionRequest(BaseModel):
     corrected_category: str
+
+
+class BudgetRequest(BaseModel):
+    amount: float = Field(gt=0)
+    currency: Literal["USD", "KHR"]
+    period: Literal["weekly", "monthly"]
+    is_enabled: bool = False
 
 
 # Categories supported by our model
@@ -82,7 +96,7 @@ CATEGORIES = [
 @app.get("/")
 def home():
     return {
-        "message": "Personal Expense Classification API is running!"
+        "message": "Spendly API is running!"
     }
 
 
@@ -210,4 +224,79 @@ def correct_expense(
         "id": expense.id,
         "predicted_category": expense.predicted_category,
         "corrected_category": expense.corrected_category
+    }
+
+
+# -----------------------------
+# 8. Get budget settings
+# -----------------------------
+
+@app.get("/budget")
+def get_budget(db: Session = Depends(get_db)):
+
+    budget = db.query(Budget).filter(
+        Budget.id == 1
+    ).first()
+
+    if budget is None:
+        return None
+
+    return {
+        "id": budget.id,
+        "amount": budget.amount,
+        "currency": budget.currency,
+        "period": budget.period,
+        "is_enabled": budget.is_enabled,
+        "updated_at": (
+            budget.updated_at.isoformat()
+            if budget.updated_at else None
+        )
+    }
+
+
+# -----------------------------
+# 9. Create or update budget
+# -----------------------------
+
+@app.put("/budget")
+def save_budget(
+    request: BudgetRequest,
+    db: Session = Depends(get_db)
+):
+
+    budget = db.query(Budget).filter(
+        Budget.id == 1
+    ).first()
+
+    if budget is None:
+        budget = Budget(
+            id=1,
+            amount=request.amount,
+            currency=request.currency,
+            period=request.period,
+            is_enabled=request.is_enabled
+        )
+
+        db.add(budget)
+
+    else:
+        budget.amount = request.amount
+        budget.currency = request.currency
+        budget.period = request.period
+        budget.is_enabled = request.is_enabled
+
+    db.commit()
+    db.refresh(budget)
+
+    return {
+        "message": "Budget settings saved successfully.",
+        "id": budget.id,
+        "amount": budget.amount,
+        "currency": budget.currency,
+        "period": budget.period,
+        "is_enabled": budget.is_enabled,
+        "updated_at": (
+            budget.updated_at.isoformat()
+            if budget.updated_at else None
+        )
     }

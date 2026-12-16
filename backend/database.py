@@ -7,16 +7,18 @@ from sqlalchemy import (
     Integer,
     String,
     Float,
+    Boolean,
     DateTime
 )
 from sqlalchemy.orm import declarative_base, sessionmaker
 from sqlalchemy.sql import func
 
+
 # Database location
 BASE_DIR = Path(__file__).resolve().parent.parent
 DATABASE_PATH = BASE_DIR / "expenses.db"
-
 DATABASE_URL = f"sqlite:///{DATABASE_PATH}"
+
 
 # Database connection
 engine = create_engine(
@@ -49,6 +51,29 @@ class Expense(Base):
     created_at = Column(
         DateTime(timezone=True),
         server_default=func.now()
+    )
+
+
+# Budget settings table
+class Budget(Base):
+    __tablename__ = "budget_settings"
+
+    id = Column(Integer, primary_key=True, default=1)
+
+    amount = Column(Float, nullable=False)
+    currency = Column(String(3), nullable=False)
+    period = Column(String(10), nullable=False)
+
+    is_enabled = Column(
+        Boolean,
+        nullable=False,
+        default=False
+    )
+
+    updated_at = Column(
+        DateTime(timezone=True),
+        server_default=func.now(),
+        onupdate=func.now()
     )
 
 

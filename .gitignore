@@ -5,6 +5,16 @@ __pycache__/
 venv/
 .env
 
+# Frontend
+node_modules/
+dist/
+
+# Local database
+*.db
+
+# Environment variables
+.env.*
+!.env.example
 # Jupyter
 .ipynb_checkpoints/
 
