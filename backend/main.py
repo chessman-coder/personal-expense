@@ -96,6 +96,14 @@ CATEGORIES = [
     "Transportation"
 ]
 
+# Vercel may forward the path with the /api prefix, so remove it
+@app.middleware("http")
+async def strip_api_prefix(request, call_next):
+    path = request.scope["path"]
+    if path.startswith("/api/"):
+        request.scope["path"] = path[4:]
+    return await call_next(request)
+
 
 # -----------------------------
 # 4. Home and health endpoints
