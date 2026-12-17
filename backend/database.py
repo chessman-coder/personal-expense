@@ -13,17 +13,24 @@ from sqlalchemy import (
 from sqlalchemy.orm import declarative_base, sessionmaker
 from sqlalchemy.sql import func
 
-
-# Database location
-BASE_DIR = Path(__file__).resolve().parent.parent
-DATABASE_PATH = BASE_DIR / "expenses.db"
-DATABASE_URL = f"sqlite:///{DATABASE_PATH}"
+import os
+from sqlalchemy import create_engine
+from sqlalchemy.pool import NullPool
 
 
-# Database connection
+DATABASE_URL = os.environ["DATABASE_URL"]
+
 engine = create_engine(
-    DATABASE_URL,
-    connect_args={"check_same_thread": False}
+    DATABASE_URL.replace(
+        "postgresql://",
+        "postgresql+psycopg://",
+        1
+    ),
+    poolclass=NullPool,
+    connect_args={
+        "sslmode": "require",
+        "prepare_threshold": None
+    }
 )
 
 SessionLocal = sessionmaker(
