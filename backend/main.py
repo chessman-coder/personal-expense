@@ -29,8 +29,8 @@ except ImportError:
 # 1. Load ML model
 # -----------------------------
 
-BASE_DIR = Path(__file__).resolve().parent.parent
-MODEL_PATH = BASE_DIR / "models" / "expense_classifier_svm.joblib"
+BACKEND_DIR = Path(__file__).resolve().parent
+MODEL_PATH = BACKEND_DIR / "models" / "expense_classifier_svm.joblib"
 
 if not MODEL_PATH.exists():
     raise FileNotFoundError(f"Model not found: {MODEL_PATH}")
