@@ -9,12 +9,20 @@ from fastapi.middleware.cors import CORSMiddleware
 from pydantic import BaseModel, Field
 from sqlalchemy.orm import Session
 
-from .database import (
-    Expense,
-    Budget,
-    create_tables,
-    get_db
-)
+try:
+    from .database import (
+        Expense,
+        Budget,
+        create_tables,
+        get_db
+    )
+except ImportError:
+    from database import (
+        Expense,
+        Budget,
+        create_tables,
+        get_db
+    )
 
 
 # -----------------------------

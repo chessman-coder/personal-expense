@@ -1,5 +1,8 @@
 
-const API_URL = (import.meta.env.VITE_API_URL || "http://127.0.0.1:8000")
+const API_URL = (
+  import.meta.env.VITE_API_URL ||
+  (import.meta.env.PROD ? "/api" : "http://127.0.0.1:8000")
+)
   .replace(/\/+$/, "");
 
 async function handleResponse(response) {
